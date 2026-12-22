@@ -16,8 +16,9 @@ Static site served by Netlify from this repository. No build step.
 - library.json: what each bill changes, and the Acts certified since the current Parliament met
 - statutes.json: the reference index of Acts and Ordinances, used by the document checker
 
-These were written by the "Sabha Brief daily update" scheduled task, which committed daily.json and
-library.json to main; Netlify redeploys on every commit. That task is switched off, so the data stays as last written.
+The "Sabha Brief daily update" scheduled task rewrites daily.json and library.json twice a day (about 7.40 am and
+9.40 pm Sri Lanka time) from official sources and commits them to main; Netlify redeploys on every commit.
+It touches no other file.
 
 ## Document checker (MCP server)
 netlify/functions/mcp.mjs serves an MCP server at /mcp. Readers add https://sabhabrief.lk/mcp to Claude as a
