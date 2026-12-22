@@ -1,6 +1,70 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-22",
  "bills": [
+  {
+   "id": "G6450",
+   "t": "Welfare Benefits (Amendment)",
+   "a": "Social security",
+   "about": "Would drop a duty to consult another minister before using powers under the 2002 Act.",
+   "src": [
+    {
+     "t": "Bill as presented, 14 Dec 2026",
+     "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PL16090%28E%29%20Bill_1797499081.pdf"
+    },
+    {
+     "t": "Bill details",
+     "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6450"
+    }
+   ],
+   "impl": {
+    "kind": "would",
+    "sum": "Would let the Minister use certain Welfare Benefits Act powers without first consulting the minister for the subject.",
+    "figs": [
+     {
+      "v": "2",
+      "l": "sections of the 2002 Act amended"
+     }
+    ],
+    "changes": [
+     "Section 9 powers would no longer need consultation with the minister in charge of the relevant subject.",
+     "Approval of the Cabinet of Ministers would still be needed.",
+     "The definition of “Minister” would follow whoever is assigned the Act under the Constitution."
+    ],
+    "who": [
+     "The Minister in charge of welfare benefits",
+     "Other ministries whose subjects are covered",
+     "People receiving welfare benefits"
+    ],
+    "when": "The bill sets no start date. Second reading is listed for 6 January 2027.",
+    "note": "Based on the bill as presented on 14 December 2026.",
+    "src": [
+     {
+      "t": "Bill as presented, 14 Dec 2026",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PL16090%28E%29%20Bill_1797499081.pdf"
+     },
+     {
+      "t": "Bill details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6450"
+     }
+    ]
+   }
+  },
+  {
+   "id": "G6430",
+   "t": "Chartered Institute of Media Professionals of Sri Lanka",
+   "a": "Media",
+   "about": "Would set up a chartered institute to introduce and maintain professional standards for media professionals.",
+   "src": [
+    {
+     "t": "Bill text",
+     "u": "https://www.parliament.lk/uploads/bills/gbills/english/6430.pdf"
+    },
+    {
+     "t": "Bill details",
+     "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6430"
+    }
+   ]
+  },
   {
    "id": "G6438",
    "t": "Elimination of Rabies and Registration of Dogs",
@@ -45,8 +109,8 @@
      "Veterinary surgeons",
      "Police and health officers"
     ],
-    "when": "The bill sets no start date.",
-    "note": "Based on the bill as presented on 24 September 2026. Parliament may amend it before it passes.",
+    "when": "The bill set no start date; certified on 17 December 2026.",
+    "note": "Based on the bill as presented on 24 September 2026. It passed with amendments on 7 December and was certified on 17 December; to be updated when the Act is printed.",
     "src": [
      {
       "t": "Bill text",
@@ -55,6 +119,10 @@
      {
       "t": "Bill details",
       "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6438"
+     },
+     {
+      "t": "Act details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/act-details/G6438"
      }
     ]
    }
@@ -212,9 +280,13 @@
      "Provincial councils",
      "Taxpayers"
     ],
-    "when": "Covers 1 January to 31 December 2027. Final vote on 14 December 2026.",
-    "note": "Figures from the bill as presented on 7 October. They can change at committee stage.",
+    "when": "Covers 1 January to 31 December 2027. Certified on 14 December 2026.",
+    "note": "Written from the Act as certified. The bill passed with amendments on 14 December 2026; the spending total did not change.",
     "src": [
+     {
+      "t": "Appropriation Act, No. 31 of 2026",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/Appropriation%28E%29%20Act%20%282%29_1797936901.pdf"
+     },
      {
       "t": "Bill text",
       "u": "https://www.parliament.lk/uploads/bills/gbills/english/6443.pdf"
@@ -263,7 +335,7 @@
      "Foreign residents",
      "Citizens leaving the country"
     ],
-    "note": "Bill as presented on 7 October 2026. A Supreme Court petition was announced on 21 October.",
+    "note": "Bill as presented on 7 October 2026. The Supreme Court required amendments, which the oversight committee accepted on 18 November.",
     "src": [
      {
       "t": "Bill text",
@@ -273,7 +345,8 @@
       "t": "Bill details",
       "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6442"
      }
-    ]
+    ],
+    "when": "Second reading is listed for 7 January 2027."
    }
   },
   {
@@ -283,12 +356,20 @@
    "about": "Gives effect to the UN Convention against Transnational Organized Crime.",
    "src": [
     {
+     "t": "Bill text",
+     "u": "https://www.parliament.lk/uploads/bills/gbills/english/6445.pdf"
+    },
+    {
      "t": "Business of the House, 20 Oct",
      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5478"
     },
     {
      "t": "Bill details",
      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6445"
+    },
+    {
+     "t": "Supreme Court determination",
+     "u": "https://www.parliament.lk/uploads/bills/gbills/scdet/6445.pdf"
     }
    ]
   },
@@ -296,7 +377,7 @@
    "id": "G6444",
    "t": "Prevention of Foreign Terrorist Fighters",
    "a": "Security",
-   "about": "Gives effect to UN Security Council Resolution 2178 of 2014.",
+   "about": "Creates offences for foreign terrorist fighters, giving effect to UN Security Council Resolution 2178 of 2014.",
    "src": [
     {
      "t": "Business of the House, 20 Oct",
@@ -306,7 +387,54 @@
      "t": "Bill text",
      "u": "https://www.parliament.lk/uploads/bills/gbills/english/6444.pdf"
     }
-   ]
+   ],
+   "impl": {
+    "sum": "Makes it a crime to travel to or from Sri Lanka to plan, join or train for terrorist acts.",
+    "figs": [
+     {
+      "v": "5–20 years",
+      "l": "prison term on conviction"
+     },
+     {
+      "v": "Rs. 10m",
+      "l": "maximum fine"
+     }
+    ],
+    "changes": [
+     "Covers citizens who travel abroad, and anyone who travels to Sri Lanka, for terrorist acts or training.",
+     "Attempting, helping or conspiring carries the same penalty.",
+     "Applies outside Sri Lanka when the act is also an offence in that country.",
+     "Trials are held only in the High Court sitting in Colombo.",
+     "Arrest, detention and bail follow the Prevention of Terrorism Act or any law replacing it.",
+     "Offences are added to the Extradition Law and are not treated as political."
+    ],
+    "who": [
+     "Travellers suspected of terrorist activity",
+     "Company directors and officers",
+     "Foreign nationals arrested under the Act",
+     "Police and the High Court"
+    ],
+    "when": "Law from certification on 3 December 2026; the Act sets no later start date.",
+    "note": "Written from the Act as certified. It passed without amendment on 23 November 2026.",
+    "src": [
+     {
+      "t": "Prevention of Foreign Terrorist Fighters Act, No. 29 of 2026",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/PL15993%20-%20Act%20%28E%29_1797240588.pdf"
+     },
+     {
+      "t": "Act details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/act-details/G6444"
+     },
+     {
+      "t": "Bill text",
+      "u": "https://www.parliament.lk/uploads/bills/gbills/english/6444.pdf"
+     },
+     {
+      "t": "Bill details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6444"
+     }
+    ]
+   }
   },
   {
    "id": "G6447",
@@ -387,19 +515,78 @@
    "id": "G6441",
    "t": "Sri Lanka Cricket",
    "a": "Sport",
-   "about": "Bill on Sri Lanka Cricket. Under Supreme Court review.",
+   "about": "Sets up Sri Lanka Cricket as a statutory body to run and develop the sport.",
    "src": [
     {
      "t": "Bill details",
      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6441"
     }
-   ]
+   ],
+   "impl": {
+    "sum": "Sets up Sri Lanka Cricket as a statutory body run by a 14-member board, replacing the present association.",
+    "figs": [
+     {
+      "v": "14",
+      "l": "directors on the board"
+     },
+     {
+      "v": "7",
+      "l": "elected by voting members"
+     },
+     {
+      "v": "2",
+      "l": "independent directors must be women, at least"
+     },
+     {
+      "v": "4 years",
+      "l": "term of a director"
+     },
+     {
+      "v": "8 years",
+      "l": "lifetime limit for an elected director"
+     }
+    ],
+    "changes": [
+     "Seven independent directors are chosen by a Nominations Committee; seven are elected by members.",
+     "Past years on the old board or executive committee count towards the eight-year limit.",
+     "Clubs vote by category: a Tier A club has two votes and a Tier B club has one.",
+     "A Tier A club with fewer than 200 members drops to one vote.",
+     "Assets, contracts, court cases and staff of the present body pass to the new one.",
+     "The present interim board stays in charge until the first new board takes office."
+    ],
+    "who": [
+     "Cricket clubs and associations",
+     "Players and match officials",
+     "Present and former cricket administrators",
+     "Sri Lanka Cricket staff"
+    ],
+    "when": "Law from certification on 12 December 2026; the Act sets no later start date.",
+    "note": "Written from the Act as certified. It passed with amendments on 5 December 2026, after a Supreme Court determination.",
+    "src": [
+     {
+      "t": "Sri Lanka Cricket Act, No. 30 of 2026",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/ESTABLISHMENT%20OF%20SRI%20LANKA%20CRICKET%20%20%5BE%5D_1797584587.pdf"
+     },
+     {
+      "t": "Act details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/act-details/G6441"
+     },
+     {
+      "t": "Bill text",
+      "u": "https://www.parliament.lk/uploads/bills/gbills/english/6441.pdf"
+     },
+     {
+      "t": "Bill details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6441"
+     }
+    ]
+   }
   },
   {
    "id": "G6440",
    "t": "Protection of the State from Terrorism",
    "a": "Security",
-   "about": "Under Supreme Court review after petitions announced from 7 October.",
+   "about": "Would replace the counter-terrorism law. The Supreme Court ruled on 12 November that it needs amendments.",
    "src": [
     {
      "t": "Bill as gazetted",
@@ -412,23 +599,58 @@
    ]
   },
   {
-   "id": "GP-083-2026",
+   "id": "G6448",
    "t": "Civil Procedure Code (Amendment)",
    "a": "Justice",
-   "about": "Amends the Civil Procedure Code.",
+   "about": "Lets witnesses in Sri Lanka or abroad give evidence in civil cases by audio-visual link.",
    "src": [
     {
-     "t": "Government Printer: bills",
-     "u": "https://documents.gov.lk/web/bills"
+     "t": "Bill text",
+     "u": "https://www.parliament.lk/uploads/bills/gbills/english/6448.pdf"
     },
     {
      "t": "Bill details",
      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6448"
     }
-   ]
+   ],
+   "impl": {
+    "kind": "would",
+    "sum": "Would let courts hear witnesses in civil cases by live audio-visual link from Sri Lanka or abroad.",
+    "figs": [
+     {
+      "v": "24",
+      "l": "new sections added to the Code"
+     }
+    ],
+    "changes": [
+     "A court could order remote evidence if all parties agree, if one party applies, or on its own.",
+     "The court must be satisfied it is fair and that every party has had notice.",
+     "A court-appointed Commissioner would normally be with the witness at the remote place.",
+     "Abroad, that would be a Sri Lankan diplomatic officer where there is one.",
+     "Remote evidence would be recorded and treated as if given in the courtroom.",
+     "The party calling the witness would normally pay the cost."
+    ],
+    "who": [
+     "People in civil court cases",
+     "Witnesses abroad or unable to travel",
+     "Lawyers and judges"
+    ],
+    "when": "On a date the Minister sets by Gazette order, if passed. Second reading is listed for 6 January 2027.",
+    "note": "Based on the bill as presented on 3 November 2026.",
+    "src": [
+     {
+      "t": "Bill text",
+      "u": "https://www.parliament.lk/uploads/bills/gbills/english/6448.pdf"
+     },
+     {
+      "t": "Bill details",
+      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6448"
+     }
+    ]
+   }
   },
   {
-   "id": "GP-079-2026",
+   "id": "G6446",
    "t": "Community Based Corrections (Amendment)",
    "a": "Justice",
    "about": "Amends the law on community-based corrections.",
@@ -1136,7 +1358,7 @@
      "Creditors and banks",
      "Insolvency practitioners"
     ],
-    "when": "Six months after certification on 17 June 2026, unless the Minister extends it.",
+    "when": "Start delayed twelve months from 16 December 2026 by order of the Minister, Gazette 2517/41.",
     "src": [
      {
       "t": "Act No. 12 of 2026",
@@ -1145,6 +1367,10 @@
      {
       "t": "Act details",
       "u": "https://www.parliament.lk/en/business-of-parliament/act-details/G6419"
+     },
+     {
+      "t": "Start date order, Gazette 2517/41",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208195%20%20%28E%29_1796293065.pdf"
      }
     ]
    }
@@ -3142,23 +3368,47 @@
    ]
   },
   {
-   "id": "GP-089-2026",
+   "id": "G6449",
    "t": "Public Private Partnership",
    "a": "Finance",
-   "about": "Sets up a National Agency for Public Private Partnerships and rules for selecting and managing such projects.",
+   "about": "Would set up a National Agency for Public Private Partnerships and rules for choosing and managing such projects.",
    "src": [
     {
-     "t": "Government Printer: bills",
-     "u": "https://documents.gov.lk/web/bills"
+     "t": "Bill as presented, 5 Dec 2026",
+     "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PUBLIC%20PRIVATE%20PARTNERSHIPS%20-%20%5BE%5D_1797499206.pdf"
     },
     {
-     "t": "Bill as published, 10 Nov 2026",
-     "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PL%2016001-PUBLIC%20PRIVATE%20PARTNERSHIPS%20-%20%5BE%5D%20GAZ%20SUP_1794333276.pdf"
+     "t": "Bill details",
+     "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6449"
     }
    ]
   }
  ],
  "acts": [
+  {
+   "tag": "29",
+   "short": "Foreign terrorist fighters",
+   "d": "2026-12-03",
+   "id": "G6444"
+  },
+  {
+   "tag": "30",
+   "short": "Sri Lanka Cricket",
+   "d": "2026-12-12",
+   "id": "G6441"
+  },
+  {
+   "tag": "31",
+   "short": "2027 Budget",
+   "d": "2026-12-14",
+   "id": "G6443"
+  },
+  {
+   "tag": "32",
+   "short": "Rabies and dogs",
+   "d": "2026-12-17",
+   "id": "G6438"
+  },
   {
    "tag": "16",
    "short": "Money laundering",
