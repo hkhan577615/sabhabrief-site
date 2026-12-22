@@ -1,110 +1,110 @@
 {
- "updated": "2026-11-12T07:55:00+05:30",
+ "updated": "2026-11-16T21:55:00+05:30",
  "status": {
-  "date": "2026-11-12",
+  "date": "2026-11-16",
   "sitting": true,
-  "text": "Sitting today from 1.30 pm: the 2027 Budget Speech on the Appropriation Bill."
+  "text": "Parliament sat today for day three of the Budget debate. It sits again on Tuesday 17 November at 9.30 am."
  },
  "brief": {
   "day": {
-   "date": "2026-11-06",
-   "headline": "Five Members' motions passed",
+   "date": "2026-11-16",
+   "headline": "Budget debate reaches third day",
    "stories": [
     {
-     "track": "record",
-     "date": "2026-11-06",
-     "title": "Five motions passed",
-     "v": "5",
-     "l": "private Members' motions passed",
-     "line": "Rail, trees, education, tourism and water hyacinth.",
+     "track": "money",
+     "date": "2026-11-16",
+     "title": "Budget debate, day three",
+     "v": "3 of 7",
+     "l": "second reading debate days held",
+     "line": "Debate resumes Tuesday 17 November; second reading vote at 6 pm on 20 November.",
      "src": {
-      "t": "Business of the House, 6 Nov",
-      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5527"
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
      },
      "refs": [
-      "Five private Members' motions passed"
+      "Appropriation Bill 2027: second reading debate"
      ]
     },
     {
      "track": "oversight",
-     "date": "2026-11-06",
-     "title": "Auditor-General reports tabled",
-     "v": "2025",
-     "l": "annual report tabled",
-     "line": "Installments for 2019 and 2022 to 2025 also tabled.",
+     "date": "2026-11-16",
+     "title": "Two committee reports presented",
+     "v": "2",
+     "l": "committee reports presented",
+     "line": "Public accounts and public enterprises committees reported to the House.",
      "src": {
-      "t": "Business of the House, 6 Nov",
-      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5527"
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
      },
      "refs": [
-      "Auditor-General reports tabled"
+      "Public accounts and enterprises committee reports"
      ]
     },
     {
-     "track": "law",
-     "date": "2026-11-06",
-     "title": "Bill certificate endorsed",
-     "v": "1 bill",
-     "l": "certificate under Article 79",
-     "line": "The bill's name awaits the Hansard.",
+     "track": "oversight",
+     "date": "2026-11-16",
+     "title": "Auditor General's 2025 report",
+     "v": "5",
+     "l": "report parts presented",
+     "line": "The Speaker presented five more parts of the 2025 audit report.",
      "src": {
-      "t": "Business of the House, 6 Nov",
-      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5527"
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
      },
      "refs": [
-      "Bill certificate endorsed"
+      "Auditor General's 2025 report: five parts"
      ]
     }
    ]
   },
   "week": {
-   "from": "2026-11-03",
-   "to": "2026-11-06",
-   "headline": "Trusts Act passed; Air Force estimate approved",
+   "from": "2026-11-16",
+   "to": "2026-11-16",
+   "headline": "Budget debate continues; committees report",
    "stories": [
     {
-     "track": "law",
-     "date": "2026-11-05",
-     "title": "Trusts bill becomes law",
-     "v": "Act No. 28",
-     "l": "Trusts (Amendment) Act, 2026",
-     "line": "Passed and certified on 5 November; trusts must register.",
-     "src": {
-      "t": "Bill details: Trusts (Amendment)",
-      "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6447"
-     },
-     "refs": [
-      "Trusts (Amendment) Bill"
-     ]
-    },
-    {
      "track": "money",
-     "date": "2026-11-05",
-     "title": "Air Force estimate approved",
-     "v": "Rs. 4.26bn",
-     "l": "extra spending sought, UAV system",
-     "line": "The House approved the Air Force supplementary estimate.",
+     "date": "2026-11-16",
+     "title": "Budget debate, day three",
+     "v": "3 of 7",
+     "l": "second reading debate days held",
+     "line": "Debate resumes Tuesday 17 November; second reading vote at 6 pm on 20 November.",
      "src": {
-      "t": "Parliament news, Supplementary Estimate No. 8",
-      "u": "https://www.parliament.lk/en/home/parliament-news/view/5519"
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
      },
      "refs": [
-      "Supplementary Estimate No. 08 (Air Force)"
+      "Appropriation Bill 2027: second reading debate"
      ]
     },
     {
      "track": "oversight",
-     "date": "2026-11-03",
-     "title": "Black July select committee",
-     "v": "Approved",
-     "l": "House resolution on 1983 incident",
-     "line": "A select committee will study the incident, its impact and relief.",
+     "date": "2026-11-16",
+     "title": "Two committee reports presented",
+     "v": "2",
+     "l": "committee reports presented",
+     "line": "Public accounts and public enterprises committees reported to the House.",
      "src": {
-      "t": "Business of the House, 3 Nov",
-      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5513"
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
      },
      "refs": [
-      "Black July select committee"
+      "Public accounts and enterprises committee reports"
+     ]
+    },
+    {
+     "track": "oversight",
+     "date": "2026-11-16",
+     "title": "Auditor General's 2025 report",
+     "v": "5",
+     "l": "report parts presented",
+     "line": "The Speaker presented five more parts of the 2025 audit report.",
+     "src": {
+      "t": "Business of the House, 16 Nov",
+      "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
+     },
+     "refs": [
+      "Auditor General's 2025 report: five parts"
      ]
     }
    ]
@@ -115,14 +115,14 @@
    "k": "bh",
    "name": "Daily record",
    "gives": "Business of the House and Parliament news: what was decided",
-   "latest": "2026-11-06",
+   "latest": "2026-11-16",
    "u": "https://www.parliament.lk/en/home/business-of-the-house"
   },
   {
    "k": "gazette",
    "name": "Gazette",
    "gives": "Bills, orders and regulations as published",
-   "latest": "2026-11-10",
+   "latest": "2026-11-13",
    "u": "https://documents.gov.lk/web/extra_gazettes"
   },
   {
@@ -136,24 +136,11 @@
    "k": "hansard",
    "name": "Hansard",
    "gives": "Votes, amounts and full answers",
-   "latest": "2026-11-03",
+   "latest": "2026-11-05",
    "u": "https://www.parliament.lk/en/business-of-parliament/hansards"
   }
  ],
  "keyDates": [
-  {
-   "date": "2026-11-12",
-   "label": "Parliament sits again",
-   "track": "record"
-  },
-  {
-   "date": "2026-11-12",
-   "label": "Budget Speech",
-   "track": "money",
-   "note": "The Finance Minister presents the 2027 Budget at 1.30 pm.",
-   "bill": "G6443",
-   "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
-  },
   {
    "date": "2026-11-13",
    "end": "2026-11-20",
@@ -162,6 +149,11 @@
    "note": "Seven days of debate on the Appropriation Bill, the 2027 Budget.",
    "bill": "G6443",
    "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "Parliament sits again",
+   "track": "record"
   },
   {
    "date": "2026-11-17",
@@ -187,6 +179,13 @@
    "note": "Nineteen days, including four Saturdays, examining each ministry's allocation.",
    "bill": "G6443",
    "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
+  },
+  {
+   "date": "2026-11-30",
+   "label": "SriLankan Airlines report due",
+   "track": "oversight",
+   "note": "Oversight committee asked for a plan to bring the airline to cost recovery within two to three years.",
+   "u": "https://www.parliament.lk/en/home/parliament-news/view/5548"
   },
   {
    "date": "2026-12-14",
@@ -231,6 +230,14 @@
   {
    "t": "Parliament news, 2027 Budget timetable",
    "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
+  },
+  {
+   "t": "Parliament news, Budget presented",
+   "u": "https://www.parliament.lk/en/home/parliament-news/view/5541"
+  },
+  {
+   "t": "Business of the House, 13 Nov",
+   "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
   }
  ],
  "pipeline": [
@@ -245,9 +252,9 @@
   {
    "id": "G6443",
    "st": 1,
-   "label": "Budget process",
-   "chg": "2026-10-07",
-   "dt": "1st reading 7 Oct · Budget Speech 12 Nov · final vote 14 Dec",
+   "label": "Second reading debate",
+   "chg": "2026-11-12",
+   "dt": "1st reading 7 Oct · Budget Speech 12 Nov · 2nd reading vote 20 Nov · final vote 14 Dec",
    "watch": true
   },
   {
@@ -259,31 +266,31 @@
   },
   {
    "id": "G6444",
-   "st": 1,
-   "label": "1st reading",
-   "chg": "2026-10-20",
-   "dt": "Published 30 Sep · 1st reading 20 Oct"
+   "st": 2,
+   "label": "Committee approved",
+   "chg": "2026-11-13",
+   "dt": "Published 30 Sep · 1st reading 20 Oct · committee approval reported 13 Nov · second reading next"
   },
   {
    "id": "G6441",
    "st": 2,
-   "label": "Supreme Court petitions",
-   "chg": "2026-10-21",
-   "dt": "Presented 6 Oct · petitions announced 20 and 21 Oct"
+   "label": "Court determination received",
+   "chg": "2026-11-12",
+   "dt": "Presented 6 Oct · petitions 20 and 21 Oct · determination announced 12 Nov · second reading next"
   },
   {
    "id": "G6440",
    "st": 2,
-   "label": "Supreme Court petitions",
-   "chg": "2026-10-23",
-   "dt": "Published 6 Oct · petitions announced 7 to 23 Oct"
+   "label": "Court determination received",
+   "chg": "2026-11-12",
+   "dt": "Published 6 Oct · petitions 7 to 23 Oct · determination announced 12 Nov · second reading next"
   },
   {
    "id": "G6442",
    "st": 2,
-   "label": "Supreme Court petition",
-   "chg": "2026-10-21",
-   "dt": "1st reading 7 Oct · petition announced 21 Oct"
+   "label": "Court determination received",
+   "chg": "2026-11-12",
+   "dt": "1st reading 7 Oct · petition 21 Oct · determination announced 12 Nov · second reading next"
   },
   {
    "id": "GP-083-2026",
@@ -311,7 +318,7 @@
    "st": 4,
    "label": "Act No. 28 of 2026",
    "chg": "2026-11-05",
-   "dt": "Published 14 Oct · 1st reading 21 Oct · passed and certified 5 Nov · Act text awaited",
+   "dt": "Published 14 Oct · 1st reading 21 Oct · passed and certified 5 Nov · Act No. 28 printed",
    "watch": false
   },
   {
@@ -327,7 +334,7 @@
    "st": 4,
    "label": "Act No. 26 of 2026",
    "chg": "2026-10-30",
-   "dt": "Presented 8 Sep · passed 22 Oct · certified 30 Oct · Act No. 26 of 2026",
+   "dt": "Presented 8 Sep · passed 22 Oct · certified 30 Oct · Act No. 26 printed",
    "watch": false
   },
   {
@@ -732,6 +739,17 @@
  ],
  "gazettes": [
   {
+   "no": "2510/14",
+   "g": "2026-10-12",
+   "tabled": "2026-11-13",
+   "type": "Foreign Affairs",
+   "t": "Asset-freeze rules for designated persons",
+   "under": {
+    "t": "United Nations Act, No. 45 of 1968, section 2"
+   },
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208066%20E%29_1792476958.pdf"
+  },
+  {
    "no": "2508/27",
    "g": "2026-10-01",
    "tabled": "2026-11-03",
@@ -823,6 +841,10 @@
   {
    "t": "Hansard, 8 Oct",
    "u": "https://www.parliament.lk/uploads/businessdocs/english/24467_english_2026-10-08.pdf"
+  },
+  {
+   "t": "Business of the House, 13 Nov",
+   "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
   }
  ],
  "days": [
@@ -855,26 +877,20 @@
    ]
   },
   {
-   "date": "2026-11-13",
+   "date": "2026-11-19",
    "status": "agenda",
    "chair": "",
    "hours": "",
-   "headline": "Budget debate begins",
-   "summary": "First day of the second reading debate on the 2027 Budget, from 11 am to 6 pm.",
+   "headline": "Budget debate, sixth day",
+   "summary": "Sixth allotted day of the 2027 Budget debate.",
    "items": [
     {
      "track": "money",
      "title": "Appropriation Bill 2027: second reading debate",
      "status": "Scheduled",
-     "what": "Debate on the 2027 Budget runs from 11 am to 6 pm.",
+     "what": "Sixth allotted day of the second reading debate, from 9.30 am.",
      "bills": [
       "G6443"
-     ],
-     "points": [
-      "9.30 am: business under Standing Orders 22(1) to 22(6)",
-      "10 am: five oral questions",
-      "10.30 am: one question under Standing Order 27(2)",
-      "6 pm: adjournment motions"
      ],
      "conf": [
       "bh"
@@ -889,18 +905,18 @@
    ]
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-18",
    "status": "agenda",
    "chair": "",
    "hours": "",
-   "headline": "Budget Speech: Appropriation Bill",
-   "summary": "The Order Paper lists the Appropriation Bill for second reading at 1.30 pm, ahead of other bills and annual reports.",
+   "headline": "Budget debate, fifth day",
+   "summary": "Fifth allotted day of the 2027 Budget debate.",
    "items": [
     {
      "track": "money",
-     "title": "Appropriation Bill 2027: second reading",
+     "title": "Appropriation Bill 2027: second reading debate",
      "status": "Scheduled",
-     "what": "First item on the Order Paper; the Finance Minister presents the 2027 Budget.",
+     "what": "Fifth allotted day of the second reading debate, from 9.30 am.",
      "bills": [
       "G6443"
      ],
@@ -909,74 +925,662 @@
      ],
      "src": [
       {
-       "t": "Order Paper, 12 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24553_english_2026-11-12.pdf"
+       "t": "Parliament news, 2027 Budget timetable",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "status": "agenda",
+   "chair": "",
+   "hours": "",
+   "headline": "Budget debate, fourth day",
+   "summary": "Fourth allotted day of the 2027 Budget debate.",
+   "items": [
     {
-     "track": "law",
-     "title": "Bills listed for second reading",
+     "track": "money",
+     "title": "Appropriation Bill 2027: second reading debate",
      "status": "Scheduled",
-     "what": "Bills listed on the Order Paper after the Appropriation Bill; they may not be reached.",
+     "what": "Fourth allotted day of the second reading debate, from 9.30 am.",
      "bills": [
-      "G6438",
-      "G6441",
-      "G6440",
-      "G6445",
-      "G6444",
-      "G6442"
-     ],
-     "points": [
-      "Elimination of Rabies and Registration of Dogs (adjourned debate)",
-      "Sri Lanka Cricket",
-      "Protection of the State from Terrorism",
-      "Prevention of Organised Crimes",
-      "Prevention of Foreign Terrorist Fighters",
-      "Immigration",
-      "Chartered Institute of Media Professionals of Sri Lanka"
-     ],
-     "figs": [
-      {
-       "v": "7",
-       "l": "government bills listed after the Budget"
-      }
+      "G6443"
      ],
      "conf": [
       "bh"
      ],
      "src": [
       {
-       "t": "Order Paper, 12 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24553_english_2026-11-12.pdf"
+       "t": "Parliament news, 2027 Budget timetable",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5532"
+      },
+      {
+       "t": "Business of the House, 16 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
+      },
+      {
+       "t": "Order Paper, 17 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24614_english_2026-11-17.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "status": "record",
+   "chair": "Speaker Dr. Jagath Wickramaratne",
+   "hours": "9.30 am to 6.42 pm",
+   "headline": "Budget debate, third day",
+   "summary": "Third day of the 2027 Budget debate. The public accounts and public enterprises committees presented reports, and five parts of the Auditor General's 2025 report were tabled.",
+   "items": [
+    {
+     "track": "money",
+     "title": "Appropriation Bill 2027: second reading debate",
+     "status": "Debate continues",
+     "what": "Third of seven allotted days of debate; adjourned at 6.42 pm.",
+     "figs": [
+      {
+       "v": "3 of 7",
+       "l": "second reading debate days held"
+      }
+     ],
+     "points": [
+      "Debate resumes at 9.30 am on Tuesday 17 November",
+      "Second reading vote at 6 pm on 20 November"
+     ],
+     "bills": [
+      "G6443"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Debate continues 17 November; speeches and figures to be added from the Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 16 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
       }
      ]
     },
     {
      "track": "oversight",
-     "title": "Justice sector annual reports for approval",
-     "status": "Scheduled",
-     "what": "Annual reports with Auditor-General observations, already considered by a Sectoral Oversight Committee.",
+     "title": "Public accounts and enterprises committee reports",
+     "status": "Presented",
+     "what": "The Committee on Public Accounts and the Committee on Public Enterprises each presented a report.",
      "figs": [
       {
-       "v": "11",
-       "l": "annual reports listed for approval"
+       "v": "2",
+       "l": "committee reports presented"
       }
      ],
      "points": [
-      "Superior Courts Complex Board of Management (2022)",
-      "National Authority for the Protection of Victims of Crime and Witnesses (2022, 2023)",
-      "Legal Aid Commission (2022, 2023)",
-      "Official Languages Commission (2020 to 2023)",
-      "National Institute of Language Education and Training (2022, 2023)"
+      "Tenth Report of the Committee on Public Accounts, presented by its Chair, Kabir Hashim",
+      "Eighteenth Report of the Committee on Public Enterprises, presented by its Chair, Dr. Nishantha Samaraweera",
+      "Also tabled: steps taken on a Public Accounts report about the Ministry of Defence and its institutions"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "next": "Findings to be added when Parliament publishes the reports.",
+     "src": [
+      {
+       "t": "Business of the House, 16 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
+      }
+     ]
+    },
+    {
+     "track": "oversight",
+     "title": "Auditor General's 2025 report: five parts",
+     "status": "Presented",
+     "what": "The Speaker presented five more parts of the Auditor General's report for the 2025 financial year.",
+     "figs": [
+      {
+       "v": "5",
+       "l": "report parts presented"
+      }
+     ],
+     "points": [
+      "Second Instalment, Parts 23 and 24",
+      "Third Instalment, Part 15",
+      "Ninth Instalment, Parts 18 and 19",
+      "Annual reports tabled: Distance Learning Centre Ltd (2023) and Petroleum Development Authority (2024)"
      ],
      "conf": [
       "bh"
      ],
      "src": [
       {
-       "t": "Order Paper, 12 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24553_english_2026-11-12.pdf"
+       "t": "Business of the House, 16 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "Raised: cybersecurity, land release in North and East",
+     "status": "Questions",
+     "what": "A question on cybersecurity was answered and an adjournment motion on land release was moved.",
+     "points": [
+      "The Deputy Minister of Digital Economy answered a question on cybersecurity and protection of public funds, banks and critical infrastructure",
+      "Adjournment motion on releasing people's lands in the Northern and Eastern Provinces, moved by Thurairasa Ravikaran",
+      "Six petitions referred to the Committee on Public Petitions"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Answers to be added from the Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 16 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "status": "record",
+   "chair": "Speaker Dr. Jagath Wickramaratne",
+   "hours": "9.30 am to 6.41 pm",
+   "headline": "Budget debate, second day",
+   "summary": "Saturday sitting on the 2027 Budget. A committee asked SriLankan Airlines for a cost-recovery plan; answers gave figures on elephant deaths, volunteer teachers and rehabilitation.",
+   "items": [
+    {
+     "track": "money",
+     "title": "Appropriation Bill 2027: second reading debate",
+     "status": "Debate continues",
+     "what": "Second of seven allotted days of debate; adjourned at 6.41 pm.",
+     "figs": [
+      {
+       "v": "2 of 7",
+       "l": "second reading debate days held"
+      }
+     ],
+     "points": [
+      "Debate resumes at 9.30 am on Monday 16 November",
+      "Second reading vote at 6 pm on 20 November"
+     ],
+     "bills": [
+      "G6443"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Debate continued on 16 November; speeches and figures to be added from the Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 14 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5547"
+      }
+     ]
+    },
+    {
+     "track": "oversight",
+     "title": "SriLankan Airlines recovery plan due 30 November",
+     "status": "Report ordered",
+     "what": "The Sectoral Oversight Committee on Infrastructure and Strategic Development asked for a cost-recovery plan within two to three years.",
+     "figs": [
+      {
+       "v": "23",
+       "l": "aircraft in the current fleet"
+      },
+      {
+       "v": "29",
+       "l": "fleet target by 2029"
+      },
+      {
+       "v": "3",
+       "l": "aircraft expected by June"
+      }
+     ],
+     "points": [
+      "Report due to Parliament and the Ministry before 30 November",
+      "Treasury has taken over bank loans and bond-related debt",
+      "Aircraft procurement guidelines are to be gazetted",
+      "Restructuring options: new investors, a public-private partnership, or State ownership at cost recovery"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "next": "The committee expects the report before 30 November.",
+     "src": [
+      {
+       "t": "Parliament news, SriLankan Airlines five-year plan",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5548"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "81 elephants killed by trains since 2020",
+     "status": "Answer tabled",
+     "what": "The Minister of Environment's written answer listed steps to cut elephant deaths on railway lines.",
+     "figs": [
+      {
+       "v": "81",
+       "l": "elephants hit by trains since 2020"
+      },
+      {
+       "v": "Rs. 25.4m",
+       "l": "two tanks as elephant water sources"
+      },
+      {
+       "v": "800",
+       "l": "concrete blocks laid between sleepers"
+      }
+     ],
+     "points": [
+      "Period covered: 2020 to 12 October 2026",
+      "27 km of track near Gal Oya Junction identified as a crossing area",
+      "CCTV at Kasikote between Gal Oya and Minneriya; thermal camera pilot on trains"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Parliament news, elephant deaths on railways",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5545"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "4,700 volunteer teachers to become Teacher Assistants",
+     "status": "Answer",
+     "what": "The Deputy Minister of Education and Higher Education said Cabinet approved appointing serving volunteer teachers as Teacher Assistants.",
+     "figs": [
+      {
+       "v": "4,700",
+       "l": "volunteer teachers approved for appointment"
+      },
+      {
+       "v": "462",
+       "l": "of them, Northern and Eastern Provinces"
+      }
+     ],
+     "points": [
+      "Given in reply to an oral question",
+      "Covers volunteer teachers already serving in schools across the provinces",
+      "No further volunteer teachers will be taken into the teaching service, the Deputy Minister said"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Parliament news, volunteer teachers",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5549"
+      },
+      {
+       "t": "Order Paper, 14 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24587_english_2026-11-14.pdf"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "12,196 people rehabilitated in North and East",
+     "status": "Answer",
+     "what": "The Minister of Public Security and Parliamentary Affairs gave the number rehabilitated and reintegrated after arrest or surrender.",
+     "figs": [
+      {
+       "v": "12,196",
+       "l": "people rehabilitated and reintegrated"
+      }
+     ],
+     "points": [
+      "Covers people arrested or who surrendered during and after the conflict in the Northern and Eastern Provinces",
+      "Programmes listed: counselling, basic education, language and vocational training",
+      "A tabled report lists livelihood aid including loans, houses and equipment"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Parliament news, rehabilitation figures",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5550"
+      },
+      {
+       "t": "Order Paper, 14 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24587_english_2026-11-14.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "status": "record",
+   "chair": "Speaker Dr. Jagath Wickramaratne",
+   "hours": "9.30 am to 6.40 pm",
+   "headline": "Budget debate begins; estimate presented",
+   "summary": "First day of the 2027 Budget debate. Supplementary Estimate No. 09 and an asset-freeze order were laid. A committee cleared the foreign terrorist fighters bill.",
+   "items": [
+    {
+     "track": "money",
+     "title": "Appropriation Bill 2027: second reading debate",
+     "status": "Debate continues",
+     "what": "First of seven allotted days of debate; adjourned at 6.40 pm.",
+     "figs": [
+      {
+       "v": "1 of 7",
+       "l": "second reading debate days held"
+      }
+     ],
+     "points": [
+      "Debate resumes at 9.30 am on Saturday 14 November",
+      "Second reading vote at 6 pm on 20 November"
+     ],
+     "bills": [
+      "G6443"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Debate continues 14 November; speeches and figures to be added from the Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 13 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
+      }
+     ]
+    },
+    {
+     "track": "law",
+     "title": "Foreign terrorist fighters bill cleared by committee",
+     "status": "Committee approved",
+     "what": "The Sectoral Oversight Committee on Economic Development and International Relations approved the bill; one member opposed.",
+     "points": [
+      "Gives effect to UN Security Council Resolution 2178 of 2014",
+      "Presented for first reading on 20 October by the Minister of Foreign Affairs, Foreign Employment and Tourism",
+      "Offences cover acts in or outside Sri Lanka, by citizens or foreign nationals"
+     ],
+     "bills": [
+      "G6444"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "next": "The bill can be listed for its second reading.",
+     "src": [
+      {
+       "t": "Parliament news, committee approves bill",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5543"
+      }
+     ]
+    },
+    {
+     "track": "money",
+     "title": "Supplementary Estimate No. 09 of 2026",
+     "status": "Presented",
+     "what": "Presented to the House; the body it is for and the amount are not yet in an official source.",
+     "points": [
+      "Presented 13 November 2026"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Body, expenditure head and amount to be added from the Order Paper or Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 13 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
+      }
+     ]
+    },
+    {
+     "track": "law",
+     "title": "Asset-freeze rules tabled, Gazette 2510/14",
+     "status": "Tabled",
+     "what": "Amended rules on freezing funds and assets of persons and groups designated under the United Nations Act.",
+     "points": [
+      "Made by the Minister of Foreign Affairs, Foreign Employment and Tourism under the United Nations Act, No. 45 of 1968, section 2",
+      "Signed 9 October; published 12 October 2026",
+      "Amends the United Nations Regulations No. 1 of 2012",
+      "No advance notice of a freeze may be given; the Competent Authority notifies after the freeze"
+     ],
+     "conf": [
+      "bh",
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Business of the House, 13 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
+      },
+      {
+       "t": "United Nations Act regulations, Gazette 2510/14",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208066%20E%29_1792476958.pdf"
+      }
+     ]
+    },
+    {
+     "track": "oversight",
+     "title": "Auditor General reports presented",
+     "status": "Presented",
+     "what": "The Speaker presented further parts of the Auditor General's reports for 2023, 2024 and 2025.",
+     "figs": [
+      {
+       "v": "38",
+       "l": "audit report parts presented"
+      }
+     ],
+     "points": [
+      "Presented under Article 154(6) of the Constitution",
+      "Report on steps taken on Public Accounts Committee findings on the Ministry of Education, Higher Education and Vocational Education",
+      "Arthur C Clarke Institute for Modern Technologies annual report 2023"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Business of the House, 13 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5544"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "status": "record",
+   "chair": "Speaker Dr. Jagath Wickramaratne",
+   "hours": "1.30 pm to 6.31 pm",
+   "headline": "2027 Budget presented to Parliament",
+   "summary": "The President, as Finance Minister, delivered the 2027 Budget Speech. New food import levies were gazetted. Debate resumes 13 November.",
+   "items": [
+    {
+     "track": "money",
+     "title": "Appropriation Bill 2027: second reading",
+     "status": "Budget Speech delivered",
+     "what": "The President, as Finance Minister, moved the second reading and delivered the Budget Speech from 1.40 pm.",
+     "figs": [
+      {
+       "v": "Rs. 4,992.8bn",
+       "l": "total voted spending in the bill"
+      },
+      {
+       "v": "26 days",
+       "l": "Budget debate, 13 Nov to 14 Dec"
+      },
+      {
+       "v": "7 days",
+       "l": "second reading debate"
+      }
+     ],
+     "points": [
+      "Amendments for the committee stage due by 3 pm on Monday 16 November",
+      "Second reading vote at 6 pm on 20 November",
+      "Committee stage 21 November to 14 December, including four Saturdays",
+      "Third reading vote at 6 pm on 14 December"
+     ],
+     "bills": [
+      "G6443"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "await": [
+      "hansard"
+     ],
+     "next": "Debate resumes at 9.30 am on 13 November; Budget proposals to be added from the Hansard.",
+     "src": [
+      {
+       "t": "Business of the House, 12 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5538"
+      },
+      {
+       "t": "Parliament news, Budget presented",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5541"
+      }
+     ]
+    },
+    {
+     "track": "money",
+     "title": "Food import levies reset, Gazette 2514/31",
+     "status": "In force 13 Nov",
+     "what": "The Finance Minister set new special commodity levies on imported sprats, Maldive fish, chillies and sugar.",
+     "figs": [
+      {
+       "v": "Rs. 60/kg",
+       "l": "levy on imported sugar"
+      },
+      {
+       "v": "Rs. 75/kg",
+       "l": "levy on crushed or ground chillies"
+      },
+      {
+       "v": "Rs. 50/kg",
+       "l": "levy on whole dried chillies"
+      },
+      {
+       "v": "Rs. 10/kg",
+       "l": "levy on sprats and Maldive fish"
+      },
+      {
+       "v": "31 Dec 2027",
+       "l": "order valid until"
+      }
+     ],
+     "points": [
+      "Made under the Special Commodity Levy Act, No. 48 of 2007, section 2",
+      "Order signed by the Minister of Finance, Planning and Economic Development on 12 November",
+      "Valid from 13 November 2026 to 31 December 2027",
+      "Replaces the levy order of 31 December 2025 on the same goods"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Special Commodity Levy order, Gazette 2514/31",
+       "u": "https://www.treasury.gov.lk/api/file/717dd36e-752f-4aeb-af87-e4bd49ef67d7"
+      },
+      {
+       "t": "Acts, gazettes and circulars, Ministry of Finance",
+       "u": "https://www.treasury.gov.lk/acts-gazettes-circulars"
+      }
+     ]
+    },
+    {
+     "track": "law",
+     "title": "Supreme Court rulings on three bills",
+     "status": "Announced",
+     "what": "The Speaker announced the Supreme Court's rulings; each bill needs amendments or a special majority.",
+     "figs": [
+      {
+       "v": "3",
+       "l": "bills with court determinations announced"
+      }
+     ],
+     "points": [
+      "Sri Lanka Cricket: clauses 29 and 7(1) need a special majority unless the Court's amendments are made",
+      "Protection of the State from Terrorism: simple majority after amending clauses 26(2), 59(5)(b), 60(7) and 66(1)",
+      "Immigration: clauses 43(3), 45, 65 and 169 need amending, or a special majority"
+     ],
+     "bills": [
+      "G6441",
+      "G6440",
+      "G6442"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "next": "The bills can go to second reading with the amendments made at committee stage.",
+     "src": [
+      {
+       "t": "Business of the House, 12 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5538"
+      },
+      {
+       "t": "Parliament news, Speaker's announcements 12 Nov",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5539"
+      },
+      {
+       "t": "Determination: Sri Lanka Cricket",
+       "u": "https://www.parliament.lk/uploads/bills/gbills/scdet/6441.pdf"
+      },
+      {
+       "t": "Determination: Protection of the State from Terrorism",
+       "u": "https://www.parliament.lk/uploads/bills/gbills/scdet/6440.pdf"
+      },
+      {
+       "t": "Determination: Immigration",
+       "u": "https://www.parliament.lk/uploads/bills/gbills/scdet/6442.pdf"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "Budget papers presented",
+     "status": "Presented",
+     "what": "Eight fiscal papers were laid with the Budget, including the draft 2027 estimates.",
+     "figs": [
+      {
+       "v": "8",
+       "l": "Budget papers presented"
+      }
+     ],
+     "points": [
+      "Budget, Economic and Fiscal Position Report 2027",
+      "Major Public Investment Projects 2027-2029",
+      "National Budget 2027: Citizens Budget",
+      "Medium Term Debt Management Strategy 2027-2031 and Annual Borrowing Plan 2027",
+      "Tax Expenditure Statement 2025/2026",
+      "Cadre Information of Public Sector 2026",
+      "Mid-Year Fiscal Position Report 2026",
+      "Draft Budget Estimates for 2027"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Business of the House, 12 Nov",
+       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5538"
       }
      ]
     }
@@ -1091,21 +1695,18 @@
    "chair": "Speaker Dr. Jagath Wickramaratne",
    "hours": "to 5.58 pm",
    "headline": "Trusts bill passed; Air Force estimate approved",
-   "summary": "The House approved the Trusts (Amendment) Bill and the Air Force supplementary estimate of Rs. 4.26bn. It next sits on 6 November.",
+   "summary": "The House passed the Trusts (Amendment) Bill without amendment and approved the Air Force supplementary estimate of Rs. 4.26bn, both without a division.",
    "items": [
     {
      "track": "law",
      "title": "Trusts (Amendment) Bill",
      "status": "Passed, certified",
-     "what": "Read a second and third time and certified by the Speaker the same day, as Act No. 28 of 2026.",
+     "what": "Read a second and third time without amendment and certified the same day, as Act No. 28 of 2026.",
      "conf": [
       "bh",
-      "act"
-     ],
-     "await": [
+      "act",
       "hansard"
      ],
-     "next": "Vote and any amendments to be added from the Hansard",
      "bills": [
       "G6447"
      ],
@@ -1125,6 +1726,14 @@
       {
        "t": "Acts listing",
        "u": "https://www.parliament.lk/en/business-of-parliament/acts-listing"
+      },
+      {
+       "t": "Hansard, 5 Nov 2026",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24613_english_2026-11-05.pdf"
+      },
+      {
+       "t": "Trusts (Amendment) Act, No. 28 of 2026",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/PL%20-15997%20%28E%29%20Act_1794828120.pdf"
       }
      ],
      "figs": [
@@ -1132,6 +1741,11 @@
        "v": "Act No. 28",
        "l": "Act number, 2026"
       }
+     ],
+     "points": [
+      "Passed without a division",
+      "Clauses 1 to 10 agreed in committee; bill reported without amendment",
+      "Act text printed by the Government Printer"
      ]
     },
     {
@@ -1142,20 +1756,24 @@
      "figs": [
       {
        "v": "Rs. 4.26bn",
-       "l": "extra spending sought"
+       "l": "extra spending approved"
+      },
+      {
+       "v": "4",
+       "l": "unmanned aircraft to be bought"
       }
      ],
      "points": [
-      "Debate and approval set for 5 Nov",
-      "Record lists Head 224, Programme 01"
+      "Presented 3 Nov; debated and approved 5 Nov",
+      "Approved without a division",
+      "Head 224, Programme 01",
+      "The House was told two aircraft can fly up to 14 hours and two up to 20 hours",
+      "The House was told the cost is met from suspended helicopter maintenance funds"
      ],
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Vote count to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 5 Nov",
@@ -1164,6 +1782,10 @@
       {
        "t": "Parliament news, Supplementary Estimate No. 8",
        "u": "https://www.parliament.lk/en/home/parliament-news/view/5519"
+      },
+      {
+       "t": "Hansard, 5 Nov 2026",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24613_english_2026-11-05.pdf"
       }
      ]
     },
@@ -1171,18 +1793,19 @@
      "track": "oversight",
      "title": "Committee reports presented",
      "status": "Presented",
-     "what": "Reports of the Public Finance Committee and the Governance, Justice and Civil Protection oversight committee were presented.",
+     "what": "The Public Finance Committee reported on the Air Force supplementary sum; an oversight committee on governance and justice also reported.",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Contents to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 5 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5522"
+      },
+      {
+       "t": "Hansard, 5 Nov 2026",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24613_english_2026-11-05.pdf"
       }
      ]
     },
@@ -1207,17 +1830,36 @@
      "status": "Recorded",
      "what": "Ten petitions went to the Public Petitions Committee; ministers answered questions on the Mannar-Rameswaram ferry and exports.",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Answers to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 5 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5522"
+      },
+      {
+       "t": "Hansard, 5 Nov 2026",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24613_english_2026-11-05.pdf"
       }
+     ],
+     "figs": [
+      {
+       "v": "US$ 16.0bn",
+       "l": "exports, January to September 2026"
+      },
+      {
+       "v": "US$ 10.75bn",
+       "l": "of which goods"
+      },
+      {
+       "v": "US$ 5.26bn",
+       "l": "of which services"
+      }
+     ],
+     "points": [
+      "Export figures given in a statement by the Deputy Minister of Finance and Planning",
+      "Investment approvals inside export zones are promised within 14 days"
      ]
     }
    ]
@@ -1234,11 +1876,9 @@
      "track": "money",
      "title": "Supplementary Estimate No. 07 of 2026",
      "status": "Approved",
-     "what": "The House approved supplementary sums under Head 119 and Head 102 (Programme 01 each).",
+     "what": "Extra spending for the Minister of Energy (Head 119) and the Finance Minister (Head 102).",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
      "next": "Ministry names, amounts and vote to be added from the Hansard",
@@ -1246,25 +1886,50 @@
       {
        "t": "Business of the House, 4 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5518"
+      },
+      {
+       "t": "Hansard, 4 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24586_english_2026-11-04.pdf"
       }
+     ],
+     "figs": [
+      {
+       "v": "Rs. 47bn",
+       "l": "extra spending approved"
+      },
+      {
+       "v": "Rs. 41bn",
+       "l": "fuel price subsidy, Head 119"
+      },
+      {
+       "v": "Rs. 6bn",
+       "l": "Aswesuma additional allowance, Head 102"
+      }
+     ],
+     "points": [
+      "Presented 3 November 2026",
+      "Approved 4 November 2026 without a division",
+      "Recurrent spending under Programme 01 of each head",
+      "Moved by the Minister of Ports and Civil Aviation and Minister of Energy"
      ]
     },
     {
      "track": "money",
      "title": "Import regulations, Gazette 2508/27",
      "status": "Approved",
-     "what": "The House approved regulations under the Imports and Exports (Control) Act.",
+     "what": "The House approved regulations under the Imports and Exports (Control) Act without a division.",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Vote count to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 4 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5518"
+      },
+      {
+       "t": "Hansard, 4 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24586_english_2026-11-04.pdf"
       }
      ]
     },
@@ -1277,9 +1942,7 @@
       "G6445"
      ],
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
      "next": "Supreme Court determination to be announced to the House",
@@ -1287,6 +1950,10 @@
       {
        "t": "Business of the House, 4 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5518"
+      },
+      {
+       "t": "Hansard, 4 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24586_english_2026-11-04.pdf"
       }
      ]
     },
@@ -1294,18 +1961,19 @@
      "track": "oversight",
      "title": "Public Finance Committee report",
      "status": "Presented",
-     "what": "The Committee on Public Finance report was presented by its Chair, Dr. Harsha de Silva.",
+     "what": "Committee report on Supplementary Estimate No. 07 and the import regulations, Gazette 2508/27, presented by its Chair.",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Contents to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 4 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5518"
+      },
+      {
+       "t": "Hansard, 4 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24586_english_2026-11-04.pdf"
       }
      ]
     },
@@ -1328,18 +1996,19 @@
      "track": "record",
      "title": "Answer on protecting wild elephants",
      "status": "Question",
-     "what": "The Leader of the Opposition's question on wild elephant protection was taken under Standing Order 27(2).",
+     "what": "Question by the Leader of the Opposition on a new national action plan for human-elephant conflict.",
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "hansard"
      ],
-     "next": "Answer to be added from the Hansard",
      "src": [
       {
        "t": "Business of the House, 4 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5518"
+      },
+      {
+       "t": "Hansard, 4 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24586_english_2026-11-04.pdf"
       }
      ]
     }
@@ -1445,7 +2114,7 @@
       "bh",
       "hansard"
      ],
-     "next": "Amounts for No. 07 to be added from the 4 November Hansard",
+     "next": "No. 07 approved 4 November; No. 08 approved 5 November.",
      "src": [
       {
        "t": "Business of the House, 3 Nov",
@@ -1461,6 +2130,10 @@
       }
      ],
      "figs": [
+      {
+       "v": "Rs. 47bn",
+       "l": "No. 07 extra spending sought"
+      },
       {
        "v": "Rs. 4.26bn",
        "l": "No. 08 extra spending sought"
@@ -1660,6 +2333,10 @@
       {
        "t": "Act No. 27 of 2026",
        "u": "https://www.parliament.lk/uploads/acts/gbills/english/6439.pdf"
+      },
+      {
+       "t": "Act No. 26 of 2026",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/Act26E_1794543964.pdf"
       },
       {
        "t": "Act details: Act No. 26 of 2026",
@@ -2891,7 +3568,7 @@
  ],
  "billsSince": "2024-11-21",
  "gzfeed": {
-  "from": "2026-11-02",
+  "from": "2026-11-09",
   "src": [
    {
     "t": "Gazette Extraordinary listing, Department of Government Printing",
@@ -2907,6 +3584,79 @@
    }
   ],
   "items": [
+   {
+    "no": "2514/44",
+    "d": "2026-11-13",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Mahara Pradeshiya Sabha chairman vacancy filled",
+    "by": "Returning Officer, Mahara Pradeshiya Sabha",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208156%20%28E%29%20%20IV%20%28B%29%20Filling%20of%20a%20Vacancy%2066A%281%29%20%28b%29_1794654667.pdf"
+   },
+   {
+    "no": "2514/33",
+    "d": "2026-11-12",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Walapane Pradeshiya Sabha vacancy filled",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208151%20%28E%29_1794817738.pdf"
+   },
+   {
+    "no": "2514/32",
+    "d": "2026-11-12",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Bope Poddala Pradeshiya Sabha vacancy filled",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208150%20%28E%29_1794817681.pdf"
+   },
+   {
+    "no": "2514/31",
+    "d": "2026-11-12",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Import levies on sugar, chillies and fish",
+    "by": "Ministry of Finance, Planning and Economic Development",
+    "sum": "New special commodity levies on sugar, chillies, sprats and Maldive fish apply from 13 November 2026 to 31 December 2027.",
+    "u": "https://www.treasury.gov.lk/api/file/717dd36e-752f-4aeb-af87-e4bd49ef67d7"
+   },
+   {
+    "no": "2514/30",
+    "d": "2026-11-11",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Walapane Pradeshiya Sabha vacancy filled",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208149%20%28E%29_1794817633.pdf"
+   },
+   {
+    "no": "2514/29",
+    "d": "2026-11-11",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Thawalama Pradeshiya Sabha member's seat vacated",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208147%20%28E%29_1794828014.pdf"
+   },
+   {
+    "no": "2514/28",
+    "d": "2026-11-11",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Thawalama Pradeshiya Sabha member's seat vacated",
+    "by": "Returning Officer, Thawalama Pradeshiya Sabha",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208146%20%28E%29_1794654620.pdf"
+   },
+   {
+    "no": "2514/26",
+    "d": "2026-11-11",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Manmunai South West Pradeshiya Sabha vacancy filled",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208143%20%28E%29_1794817590.pdf"
+   },
    {
     "no": "2514/02",
     "d": "2026-11-09",
@@ -2925,107 +3675,13 @@
     "by": "Sri Lanka Customs",
     "sum": "Customs duties and charges are paid at the exchange rates in the schedule, from 9 to 15 November 2026.",
     "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048523%20%28E%29_1794310793.pdf"
-   },
-   {
-    "no": "2513/38",
-    "d": "2026-11-05",
-    "kind": "Extraordinary",
-    "cat": "land",
-    "t": "Title settled for Depanama land parcel",
-    "by": "Land Title Settlement Department",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048503%20E_1794397134.pdf"
-   },
-   {
-    "no": "2513/30",
-    "d": "2026-11-04",
-    "kind": "Extraordinary",
-    "cat": "elect",
-    "t": "Akkaraipattu Municipal Council vacancy filled",
-    "by": "Returning Officer, Akkaraipattu Municipal Council",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208135%20%28E%29%20%20IV%20%28B%29%20Filling%20of%20a%20Vacancy%2066A%281%29%20%28b%29_1794051016.pdf"
-   },
-   {
-    "no": "2513/29",
-    "d": "2026-11-04",
-    "kind": "Extraordinary",
-    "cat": "rules",
-    "t": "National Single Window for Trade electronic transaction regulation",
-    "by": "Ministry of Digital Economy",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048495%20%28E%29_1793867806.pdf"
-   },
-   {
-    "no": "2513/28",
-    "d": "2026-11-04",
-    "kind": "Extraordinary",
-    "cat": "elect",
-    "t": "Damana Pradeshiya Sabha vacancy filled",
-    "by": "Returning Officer, Damana Pradeshiya Sabha",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208134%20%28E%29%20%20IV%20%28B%29%20Filling%20of%20a%20Vacancy_1794050978.pdf"
-   },
-   {
-    "no": "2513/26",
-    "d": "2026-11-04",
-    "kind": "Extraordinary",
-    "cat": "elect",
-    "t": "Norwood Pradeshiya Sabha vice chairman election meeting",
-    "by": "Commissioner of Local Government, Central Province",
-    "sum": "The meeting to elect a vice chairman for Norwood Pradeshiya Sabha is set for 16 November 2026 at 11 am.",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G48494%28E%29%28C%29%20%20%5BIV%20-%20B%5D_1794386863.pdf"
-   },
-   {
-    "no": "2513/12",
-    "d": "2026-11-03",
-    "kind": "Extraordinary",
-    "cat": "notice",
-    "t": "Kataragama Budget 2027 open to inspection",
-    "by": "Kataragama Pradeshiya Sabha",
-    "sum": "The draft 2027 budget can be inspected at the Sabha library from 4 to 12 November 2026.",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG8132%28E%29-%20IV-B%20Kataragama%20PS_1794386975.pdf"
-   },
-   {
-    "no": "2513/07",
-    "d": "2026-11-02",
-    "kind": "Extraordinary",
-    "cat": "notice",
-    "t": "Sri Jayawardenapura Kotte Budget 2027 open to inspection",
-    "by": "Sri Jayawardenapura Kotte Municipal Council",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208075%20J%20Pura%20%28E%29_1794295613.pdf"
-   },
-   {
-    "no": "2513/05",
-    "d": "2026-11-02",
-    "kind": "Extraordinary",
-    "cat": "elect",
-    "t": "Karachchi Pradeshiya Sabha vacancy filled",
-    "by": "Returning Officer, Karachchi Pradeshiya Sabha",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208130%20%28E%29_1793955116.pdf"
-   },
-   {
-    "no": "2513/02",
-    "d": "2026-11-02",
-    "kind": "Extraordinary",
-    "cat": "tax",
-    "t": "Special commodity levy on imported rice removed",
-    "by": "Ministry of Finance, Planning and Economic Development",
-    "sum": "The special commodity levy on imported raw and parboiled rice is removed from 3 November 2026.",
-    "u": "https://www.treasury.gov.lk/api/file/99a97bcc-d9f6-4bb7-9412-4dbd18fa8133"
-   },
-   {
-    "no": "2513/01",
-    "d": "2026-11-02",
-    "kind": "Extraordinary",
-    "cat": "tax",
-    "t": "Customs rates of exchange from 2 November",
-    "by": "Sri Lanka Customs",
-    "sum": "Customs duties and charges are paid at the exchange rates in the schedule, from 2 to 8 November 2026.",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048483%20%28E%29_1793697508.pdf"
    }
   ]
  },
  "posts": {
-  "date": "2026-11-12",
-  "x": "The 2027 Budget Speech is today at 1.30 pm. A Public Private Partnership Bill, published 10 November, would set up a national agency for such projects. The Budget's second reading vote is set for 6 pm on 20 November.",
-  "wa": "2027 Budget presented today; PPP bill published\n- Parliament sits at 1.30 pm today for the 2027 Budget Speech on the Appropriation Bill\n- Second reading debate runs 13 to 20 November; committee stage 21 November to 14 December\n- A Public Private Partnership Bill, published 10 November, would set up a National Agency for Public Private Partnerships\n- The Civil Procedure Code (Amendment) Bill had its first reading on 3 November and was referred to a Sectoral Oversight Committee\nNext: second reading vote on the Budget at 6 pm on 20 November; final vote at 6 pm on 14 December."
+  "date": "2026-11-16",
+  "x": "Parliament held day three of seven in the 2027 Budget second reading debate on 16 November. The vote is at 6 pm on 20 November. The public accounts and public enterprises committees each presented a report.",
+  "wa": "Budget debate: day three of seven\n- Parliament sat from 9.30 am to 6.42 pm on 16 November for the 2027 Budget second reading debate.\n- The Committee on Public Accounts presented its tenth report and the Committee on Public Enterprises its eighteenth.\n- Five more parts of the Auditor General's 2025 report were presented.\n- The Trusts (Amendment) Act, No. 28 of 2026, is now printed; trusts must register with the Registrar-General.\nNext: the debate resumes at 9.30 am on 17 November. The second reading vote is at 6 pm on 20 November."
  },
  "gzlinks": {
   "2384/27": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/2384-27_E_1784565914.pdf",
@@ -3037,6 +3693,7 @@
   "2468/08": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/2468-08_E_1784567756.pdf",
   "2501/88": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%207908%20%28E%29_1789381225.pdf",
   "2502/21": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%207919%20I-I%20%20Custom%20%28E%29_1791353826.pdf",
-  "2508/27": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208048%20E%29_1791971160.pdf"
+  "2508/27": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208048%20E%29_1791971160.pdf",
+  "2513/02": "https://www.treasury.gov.lk/api/file/99a97bcc-d9f6-4bb7-9412-4dbd18fa8133"
  }
 }

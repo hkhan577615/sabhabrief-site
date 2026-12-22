@@ -1,33 +1,31 @@
 # Sabha Brief: site package
 
-Static site. No build step. Upload this folder as it is.
+An independent record of Sri Lanka's Parliament, built only from official government sources.
+Static site served by Netlify from this repository. No build step.
 
-## Files
-- index.html (This week), bills.html, gazette.html, about.html: the site
-- index.html shows one sitting week at a time: the headline and key decisions, then every item by day,
-  each opening to its figures, next step, what a bill changes and its sources. Older weeks are linked
-  at the bottom. Links to the retired record.html are redirected here by netlify.toml.
-- gazette.html: the Gazette feed (daily.json gzfeed), notices from last week on; 404.html
-- sitemap.xml: the site's four pages
-- netlify.toml: also redirects the retired Jobs addresses (/jobs.html, /job/*, /apply.html) so old links still work
-- post.html: unlisted page showing the day's draft X and WhatsApp channel posts (daily.json posts) with Copy buttons; nothing is posted automatically
-- daily.json, library.json: the data, replaced every night
-- site.css, site.js, favicon.svg, robots.txt
-- netlify.toml: tells Netlify to serve the JSON files fresh
+## Pages
+- index.html (This week): one sitting week at a time: the headline and key decisions, then every item by day,
+  each opening to its figures, next step, what a bill changes and its sources. Older weeks are linked at the bottom.
+- bills.html: every government bill of the current Parliament, grouped by outcome
+- gazette.html: the Gazette feed (daily.json gzfeed), notices from last week on
+- about.html: how Parliament makes law and how the site tracks it
+- 404.html
 
-## Nightly update
-The nightly task replaces daily.json (and library.json when it changes) in the GitHub repo.
-Netlify redeploys automatically on each commit. Never edit the HTML by hand on GitHub
-unless you also want the change kept; the nightly task only touches the two JSON files.
+## Data
+- daily.json: sittings, bills pipeline, Gazette feed and the week's brief
+- library.json: what each bill changes, and the Acts certified since the current Parliament met
+- statutes.json: the reference index of Acts and Ordinances, used by the document checker
 
+These were written by the "Sabha Brief daily update" scheduled task, which committed daily.json and
+library.json to main; Netlify redeploys on every commit. That task is switched off, so the data stays as last written.
 
 ## Document checker (MCP server)
-netlify/functions/mcp.mjs serves an MCP server at /mcp. Readers add https://<this site>/mcp to Claude
-as a custom connector, upload a notice or contract in a Claude chat, and Claude checks it against the
-official text of the Acts it cites. The server never sees the document: it only looks up Acts in
-statutes.json and library.json and reads Act text from parliament.lk, gov.lk or supremecourt.lk.
-package.json holds its one dependency (unpdf, to read PDFs); Netlify installs it on deploy.
+netlify/functions/mcp.mjs serves an MCP server at /mcp. Readers add https://sabhabrief.lk/mcp to Claude as a
+custom connector, upload a notice or contract, and Claude checks it against the official text of the Acts it cites.
+The server never sees the document: it only looks up Acts in statutes.json and library.json and reads Act text
+from parliament.lk, gov.lk or supremecourt.lk. package.json holds its one dependency (unpdf, to read PDFs).
 
-## Acts index
-statutes.json is the reference index of Acts and Ordinances (with summaries of key business Acts).
-It is built from official listings by a separate task and is not touched by the nightly update.
+## Other files
+- site.css, site.js, favicon.svg, robots.txt, sitemap.xml
+- netlify.toml: serves the JSON fresh, hides the function source, and redirects retired addresses, including the
+  old Jobs pages (/jobs.html, /job/*, /apply.html), which now live at closingdate.lk
