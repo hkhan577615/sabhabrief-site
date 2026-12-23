@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T21:52:25+05:30",
+ "updated": "2026-12-23T07:44:18+05:30",
  "status": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -194,6 +194,13 @@
    "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5678"
   },
   {
+   "date": "2027-01-16",
+   "label": "Report due: coal procurement inquiry",
+   "track": "oversight",
+   "note": "New deadline for the commission examining coal imports for power generation, set by Gazette 2519/22.",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
+  },
+  {
    "date": "2027-01-18",
    "label": "Report due: cyclone preparedness",
    "track": "oversight",
@@ -246,6 +253,10 @@
   {
    "t": "Inquiry extension, Gazette 2520/07",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048282%20-%20I%20%28I%29%20%28E%29%20President_1797940795.pdf"
+  },
+  {
+   "t": "Coal inquiry extension, Gazette 2519/22",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
   }
  ],
  "pipeline": [
@@ -4507,6 +4518,16 @@
     "t": "Mirigama Pradeshiya Sabha seat declared vacant",
     "by": "Election Commission",
     "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208232%20%28E%29_1797938475.pdf"
+   },
+   {
+    "no": "2519/22",
+    "d": "2026-12-16",
+    "kind": "Extraordinary",
+    "cat": "notice",
+    "t": "Coal procurement inquiry given one more month",
+    "by": "Presidential Secretariat",
+    "sum": "The Special Presidential Commission's final report is now due by 16 January 2027, not 16 December 2026.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
    },
    {
     "no": "2519/06",
