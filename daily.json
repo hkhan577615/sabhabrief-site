@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T07:44:18+05:30",
+ "updated": "2026-12-24T21:45:10+05:30",
  "status": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -122,7 +122,7 @@
    "k": "gazette",
    "name": "Gazette",
    "gives": "Bills, orders and regulations as published",
-   "latest": "2026-12-22",
+   "latest": "2026-12-24",
    "u": "https://documents.gov.lk/web/extra_gazettes"
   },
   {
@@ -150,12 +150,26 @@
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048832%20-%20I%20%28I%29%20%28E%29%20SRI%20PADA%20PILGRIMAGE%20SEASON%20PRESS_1797945241.pdf"
   },
   {
+   "date": "2026-12-27",
+   "label": "Armed forces called out, Gazette 2520/26",
+   "track": "law",
+   "note": "Army, Navy and Air Force are called out to maintain public order in all 25 districts.",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048887%20-%28E%29%20I-I%20Public%20Security%20%28September%29_1798107103.pdf"
+  },
+  {
    "date": "2027-01-01",
    "label": "2027 Budget takes effect",
    "track": "money",
    "note": "Ministries can spend under the Appropriation Act, No. 31 of 2026, from this date.",
    "bill": "G6443",
    "u": "https://www.parliament.lk/en/home/parliament-news/view/5684"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Ports levy exemptions start, Gazette 2520/27",
+   "track": "money",
+   "note": "Newsprint and certain batteries become exempt from the Ports and Airports Development Levy on imports.",
+   "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
   },
   {
    "date": "2027-01-05",
@@ -257,6 +271,14 @@
   {
    "t": "Coal inquiry extension, Gazette 2519/22",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
+  },
+  {
+   "t": "Public Security Ordinance order, Gazette 2520/26",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048887%20-%28E%29%20I-I%20Public%20Security%20%28September%29_1798107103.pdf"
+  },
+  {
+   "t": "Ports levy order, Gazette 2520/27",
+   "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
   }
  ],
  "pipeline": [
@@ -1037,6 +1059,66 @@
    ]
   },
   {
+   "date": "2026-12-24",
+   "status": "record",
+   "chair": "",
+   "hours": "No sitting",
+   "headline": "Armed forces called out; ports levy eased",
+   "summary": "The armed forces were called out from 27 December, and some imports were exempted from the ports and airports levy.",
+   "items": [
+    {
+     "track": "law",
+     "title": "Armed forces called out, Gazette 2520/26",
+     "status": "From 27 Dec",
+     "what": "The President called out the armed forces to maintain public order in all 25 districts.",
+     "figs": [
+      {
+       "v": "25",
+       "l": "districts covered"
+      }
+     ],
+     "points": [
+      "Applies to all members of the Army, Navy and Air Force",
+      "Made under the Public Security Ordinance, section 12"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Public Security Ordinance order, Gazette 2520/26",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048887%20-%28E%29%20I-I%20Public%20Security%20%28September%29_1798107103.pdf"
+      }
+     ]
+    },
+    {
+     "track": "money",
+     "title": "Ports levy exemptions, Gazette 2520/27",
+     "status": "From 1 Jan",
+     "what": "Newsprint and certain batteries become exempt from the Ports and Airports Development Levy.",
+     "points": [
+      "Newsprint in rolls or sheets (tariff code 4801.00)",
+      "Other lead-acid batteries (8507.20.90)",
+      "Other lithium-ion batteries (8507.60.90)",
+      "Made under the Ports and Airports Development Levy Act, No. 18 of 2011, section 3"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Ports levy order (Sinhala), Gazette 2520/27",
+       "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
+      },
+      {
+       "t": "Acts, gazettes and circulars, Ministry of Finance",
+       "u": "https://www.treasury.gov.lk/acts-gazettes-circulars"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "status": "record",
    "chair": "",
@@ -1073,7 +1155,7 @@
       },
       {
        "t": "Freezing order, Gazette 2520/03",
-       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G48878%20-%2021.12.2026%20-%20Un%20Regulation%20I-I%20---%28E%29%20.NEWpdf_1797853511.pdf"
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G48878%20-%2024.12.2026%20-%20Un%20Regulation%20I-I%20---%28E%29_1798091894.pdf"
       }
      ]
     },
@@ -4266,144 +4348,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-16",
-   "status": "record",
-   "chair": "Speaker Dr. Jagath Wickramaratne",
-   "hours": "9.30 am to 6.42 pm",
-   "headline": "Budget debate, third day",
-   "summary": "Third day of the 2027 Budget debate. The public accounts and public enterprises committees presented reports, and five parts of the Auditor General's 2025 report were tabled.",
-   "items": [
-    {
-     "track": "money",
-     "title": "Appropriation Bill 2027: second reading debate",
-     "status": "Debate continues",
-     "what": "Third of seven allotted days of debate; adjourned at 6.42 pm.",
-     "figs": [
-      {
-       "v": "3 of 7",
-       "l": "second reading debate days held"
-      }
-     ],
-     "points": [
-      "Debate resumes at 9.30 am on Tuesday 17 November",
-      "Second reading vote at 6 pm on 20 November"
-     ],
-     "bills": [
-      "G6443"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "next": "The second reading passed on 20 November.",
-     "src": [
-      {
-       "t": "Business of the House, 16 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
-      },
-      {
-       "t": "Hansard, 16 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24685_english_2026-11-16.pdf"
-      }
-     ]
-    },
-    {
-     "track": "oversight",
-     "title": "Public accounts and enterprises committee reports",
-     "status": "Presented",
-     "what": "The Committee on Public Accounts and the Committee on Public Enterprises each presented a report.",
-     "figs": [
-      {
-       "v": "2",
-       "l": "committee reports presented"
-      }
-     ],
-     "points": [
-      "Tenth Report of the Committee on Public Accounts, presented by its Chair, Kabir Hashim",
-      "Eighteenth Report of the Committee on Public Enterprises, presented by its Chair, Dr. Nishantha Samaraweera",
-      "Also tabled: steps taken on a Public Accounts report about the Ministry of Defence and its institutions"
-     ],
-     "conf": [
-      "bh"
-     ],
-     "next": "Findings to be added when Parliament publishes the reports.",
-     "src": [
-      {
-       "t": "Business of the House, 16 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
-      }
-     ]
-    },
-    {
-     "track": "oversight",
-     "title": "Auditor General's 2025 report: five parts",
-     "status": "Presented",
-     "what": "The Speaker presented five more parts of the Auditor General's report for the 2025 financial year.",
-     "figs": [
-      {
-       "v": "5",
-       "l": "report parts presented"
-      }
-     ],
-     "points": [
-      "Second Instalment, Parts 23 and 24",
-      "Third Instalment, Part 15",
-      "Ninth Instalment, Parts 18 and 19",
-      "Annual reports tabled: Distance Learning Centre Ltd (2023) and Petroleum Development Authority (2024)"
-     ],
-     "conf": [
-      "bh"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 16 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
-      }
-     ]
-    },
-    {
-     "track": "record",
-     "title": "Raised: cybersecurity, land release in North and East",
-     "status": "Questions",
-     "what": "A question on cybersecurity was answered and an adjournment motion on land release was moved.",
-     "points": [
-      "The Deputy Minister of Digital Economy answered a question on cybersecurity and protection of public funds, banks and critical infrastructure",
-      "Adjournment motion on releasing people's lands in the Northern and Eastern Provinces, moved by Thurairasa Ravikaran",
-      "Six petitions referred to the Committee on Public Petitions"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "next": "A Cyber Security Bill is expected in Parliament in early 2027, the Deputy Minister said.",
-     "src": [
-      {
-       "t": "Business of the House, 16 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5552"
-      },
-      {
-       "t": "Hansard, 16 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24685_english_2026-11-16.pdf"
-      }
-     ],
-     "figs": [
-      {
-       "v": "2,109",
-       "l": "cyber alerts to institutions, January to October"
-      },
-      {
-       "v": "2,035",
-       "l": "cyber incidents recorded in 2026 so far"
-      },
-      {
-       "v": "17 of 37",
-       "l": "critical institutions linked to monitoring centre"
-      }
-     ]
-    }
-   ]
   }
  ],
  "billsSince": "2024-11-21",
@@ -4424,6 +4368,26 @@
    }
   ],
   "items": [
+   {
+    "no": "2520/27",
+    "d": "2026-12-24",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Ports levy lifted on newsprint and some batteries",
+    "by": "Ministry of Finance",
+    "sum": "Newsprint and some batteries are exempt from the Ports and Airports Development Levy from 1 January 2027.",
+    "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
+   },
+   {
+    "no": "2520/26",
+    "d": "2026-12-24",
+    "kind": "Extraordinary",
+    "cat": "rules",
+    "t": "Armed forces called out in all districts",
+    "by": "Presidential Secretariat",
+    "sum": "The Army, Navy and Air Force are called out to maintain public order from 27 December 2026.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048887%20-%28E%29%20I-I%20Public%20Security%20%28September%29_1798107103.pdf"
+   },
    {
     "no": "2520/07",
     "d": "2026-12-22",
@@ -4462,7 +4426,7 @@
     "t": "Assets of listed persons frozen",
     "by": "Ministry of Defence",
     "sum": "Freezes all funds and assets of persons and groups on the list in Gazette 2520/02.",
-    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G48878%20-%2021.12.2026%20-%20Un%20Regulation%20I-I%20---%28E%29%20.NEWpdf_1797853511.pdf"
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G48878%20-%2024.12.2026%20-%20Un%20Regulation%20I-I%20---%28E%29_1798091894.pdf"
    },
    {
     "no": "2520/02",
@@ -4473,6 +4437,25 @@
     "by": "Ministry of Defence",
     "sum": "Replaces the asset-freeze list with 208 individuals and 16 entities.",
     "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048877%20-%2021.12.2026%20-%20Un%20Regulation%20I-I%20---%28E%29%20_1797852279.pdf"
+   },
+   {
+    "no": "2520/01",
+    "d": "2026-12-21",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Customs rates of exchange from 21 December",
+    "by": "Sri Lanka Customs",
+    "sum": "Customs duties and charges are paid at the exchange rates in the schedule, from 21 to 27 December 2026.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048876%20%28E%29%20I-I%20Foriegn%20Exchange%2021.12.2026_1798094087.pdf"
+   },
+   {
+    "no": "2519/38",
+    "d": "2026-12-17",
+    "kind": "Extraordinary",
+    "cat": "notice",
+    "t": "Utilities regulator revises its 2026 budget",
+    "by": "Public Utilities Commission of Sri Lanka",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208239%20-%20I%20%28I%29%20%28E%29%20Public%20Utilities%20Commission_1798100793.pdf"
    },
    {
     "no": "2519/27",
@@ -4528,6 +4511,15 @@
     "by": "Presidential Secretariat",
     "sum": "The Special Presidential Commission's final report is now due by 16 January 2027, not 16 December 2026.",
     "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
+   },
+   {
+    "no": "2519/21",
+    "d": "2026-12-16",
+    "kind": "Extraordinary",
+    "cat": "elect",
+    "t": "Musali Pradeshiya Sabha seat declared vacant",
+    "by": "Election Commission",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208231%20%28E%29%20%20IV%20%28B%29%20%2010A%281%29%20%28a%29%20L.A.E.O%20Notices_1798100721.pdf"
    },
    {
     "no": "2519/06",
