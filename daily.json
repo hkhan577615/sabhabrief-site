@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T21:45:10+05:30",
+ "updated": "2026-12-27T07:41:50+05:30",
  "status": {
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -338,10 +338,10 @@
   },
   {
    "id": "G6430",
-   "st": 1,
-   "label": "1st reading",
-   "chg": "2026-07-22",
-   "dt": "Published 5 Jun · 1st reading 22 Jul · second reading next"
+   "st": 2,
+   "label": "Court determination received",
+   "chg": "2026-09-08",
+   "dt": "Published 5 Jun · 1st reading 22 Jul · petition 7 Aug · determination announced 8 Sep · second reading next"
   },
   {
    "id": "G6438",
