@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T07:41:38+05:30",
+ "updated": "2026-12-29T21:42:26+05:30",
  "status": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -122,7 +122,7 @@
    "k": "gazette",
    "name": "Gazette",
    "gives": "Bills, orders and regulations as published",
-   "latest": "2026-12-24",
+   "latest": "2026-12-28",
    "u": "https://documents.gov.lk/web/extra_gazettes"
   },
   {
@@ -136,7 +136,7 @@
    "k": "hansard",
    "name": "Hansard",
    "gives": "Votes, amounts and full answers",
-   "latest": "2026-11-25",
+   "latest": "2026-11-26",
    "u": "https://www.parliament.lk/en/business-of-parliament/hansards"
   }
  ],
@@ -163,6 +163,13 @@
    "track": "money",
    "note": "Newsprint and certain batteries become exempt from the Ports and Airports Development Levy on imports.",
    "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Colombo parking fees change, Gazette 2520/11",
+   "track": "money",
+   "note": "New hourly street parking rates and late fees start in the city of Colombo.",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
   },
   {
    "date": "2027-01-05",
@@ -268,6 +275,10 @@
   {
    "t": "Ports levy order, Gazette 2520/27",
    "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
+  },
+  {
+   "t": "Parking fees notice, Gazette 2520/11",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
   }
  ],
  "pipeline": [
@@ -3426,22 +3437,28 @@
       {
        "v": "Rs. 66.8bn",
        "l": "2027, per the Appropriation Act"
+      },
+      {
+       "v": "Rs. 26.3bn",
+       "l": "of that, Department of Prisons"
+      },
+      {
+       "v": "Rs. 800m",
+       "l": "added to prisons capital spending"
       }
      ],
      "points": [
-      "Head 232 passed with amendments; the others unchanged"
+      "Prisons capital spending (Head 232) was raised from Rs. 5.05bn to Rs. 5.85bn by amendment",
+      "The other heads passed unchanged"
      ],
      "bills": [
       "G6443"
      ],
      "conf": [
       "bh",
-      "act"
-     ],
-     "await": [
+      "act",
       "hansard"
      ],
-     "next": "Speeches and figures to be added from the Hansard.",
      "src": [
       {
        "t": "Business of the House, 26 Nov",
@@ -3454,6 +3471,10 @@
       {
        "t": "Appropriation Act, No. 31 of 2026",
        "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/Appropriation%28E%29%20Act%20%282%29_1797936901.pdf"
+      },
+      {
+       "t": "Hansard, 26 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24852_english_2026-11-26.pdf"
       }
      ]
     },
@@ -3501,12 +3522,50 @@
       "National Institute of Language Education and Training (2022, 2023)"
      ],
      "conf": [
-      "bh"
+      "bh",
+      "hansard"
      ],
      "src": [
       {
        "t": "Business of the House, 26 Nov",
        "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5591"
+      },
+      {
+       "t": "Hansard, 26 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24852_english_2026-11-26.pdf"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "Answer: economic and wholesale trade centres",
+     "status": "Answered",
+     "what": "The Minister of Trade gave the number of dedicated economic centres and the cost of two wholesale centres.",
+     "figs": [
+      {
+       "v": "18",
+       "l": "dedicated economic centres established"
+      },
+      {
+       "v": "Rs. 84m",
+       "l": "contract value, Matara wholesale centre"
+      },
+      {
+       "v": "Rs. 101m",
+       "l": "contract value, Kurunegala wholesale centre"
+      }
+     ],
+     "points": [
+      "Matara opened on 11 November 2026",
+      "Kurunegala was 95% built and due to open on 19 December 2026"
+     ],
+     "conf": [
+      "hansard"
+     ],
+     "src": [
+      {
+       "t": "Hansard, 26 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24852_english_2026-11-26.pdf"
       }
      ]
     }
@@ -4358,6 +4417,44 @@
   ],
   "items": [
    {
+    "no": "2521/10",
+    "d": "2026-12-28",
+    "kind": "Extraordinary",
+    "cat": "notice",
+    "t": "Vavuniya North council chair suspended, inquiry appointed",
+    "by": "Governor, Northern Province",
+    "sum": "The chairperson is suspended for three months from 28 December 2026 while a retired judge conducts an inquiry.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208266%20%28E%29_1798536032.pdf"
+   },
+   {
+    "no": "2521/04",
+    "d": "2026-12-28",
+    "kind": "Extraordinary",
+    "cat": "appt",
+    "t": "Northern Province Chief Secretary appointed",
+    "by": "Presidential Secretariat",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048892%20%20%28E%29%20I%20-%20I%20%20Appointed%20by%20President_1798517355.pdf"
+   },
+   {
+    "no": "2521/01",
+    "d": "2026-12-28",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Customs rates of exchange from 28 December",
+    "by": "Sri Lanka Customs",
+    "sum": "Customs duties and charges are paid at the scheduled exchange rates from 28 December 2026 to 3 January 2027.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048891%20%28E%29_1798545100.pdf"
+   },
+   {
+    "no": "2521",
+    "d": "2026-12-24",
+    "kind": "Weekly",
+    "cat": "notice",
+    "t": "Weekly notices: tenders, unclaimed post sale, bank auctions",
+    "by": "Department of Government Printing",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/gazette-content/I-II-B%20%28E%29%2024.12.2026%20Tem._1798530181.pdf"
+   },
+   {
     "no": "2520/27",
     "d": "2026-12-24",
     "kind": "Extraordinary",
@@ -4376,6 +4473,16 @@
     "by": "Presidential Secretariat",
     "sum": "The Army, Navy and Air Force are called out to maintain public order from 27 December 2026.",
     "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048887%20-%28E%29%20I-I%20Public%20Security%20%28September%29_1798107103.pdf"
+   },
+   {
+    "no": "2520/11",
+    "d": "2026-12-22",
+    "kind": "Extraordinary",
+    "cat": "rules",
+    "t": "Colombo street parking and late fees revised",
+    "by": "Colombo Municipal Council",
+    "sum": "From 1 January 2027, cars pay Rs. 100 an hour, or Rs. 150 in Fort and Pettah.",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
    },
    {
     "no": "2520/07",
