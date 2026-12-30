@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T21:42:26+05:30",
+ "updated": "2026-12-30T21:42:57+05:30",
  "status": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -115,7 +115,7 @@
    "k": "bh",
    "name": "Daily record",
    "gives": "Business of the House and Parliament news: what was decided",
-   "latest": "2026-12-18",
+   "latest": "2026-12-30",
    "u": "https://www.parliament.lk/en/home/business-of-the-house"
   },
   {
@@ -129,7 +129,7 @@
    "k": "act",
    "name": "Acts",
    "gives": "The final law and its number",
-   "latest": "2026-12-14",
+   "latest": "2026-12-17",
    "u": "https://documents.gov.lk/web/acts"
   },
   {
@@ -170,6 +170,13 @@
    "track": "money",
    "note": "New hourly street parking rates and late fees start in the city of Colombo.",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Legal interest rate becomes 12.67%, Gazette 2519/41",
+   "track": "law",
+   "note": "The Central Bank sets this rate under the Civil Procedure Code, the law on civil court cases.",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
   },
   {
    "date": "2027-01-05",
@@ -279,6 +286,10 @@
   {
    "t": "Parking fees notice, Gazette 2520/11",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
+  },
+  {
+   "t": "Legal rate of interest, Gazette 2519/41",
+   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
   }
  ],
  "pipeline": [
@@ -348,7 +359,7 @@
    "st": 4,
    "label": "Act No. 32 of 2026",
    "chg": "2026-12-17",
-   "dt": "Presented 24 Sep · passed 7 Dec · certified 17 Dec · Act text to be printed",
+   "dt": "Presented 24 Sep · passed 7 Dec · certified 17 Dec · Act No. 32 printed · start date to be gazetted",
    "watch": false
   },
   {
@@ -1183,6 +1194,45 @@
    ]
   },
   {
+   "date": "2026-12-18",
+   "status": "record",
+   "chair": "",
+   "hours": "No sitting",
+   "headline": "Legal interest rate set for 2027",
+   "summary": "The Central Bank set the interest rates used under two court laws from 1 January 2027.",
+   "items": [
+    {
+     "track": "law",
+     "title": "Legal interest rate set, Gazette 2519/41",
+     "status": "From 1 Jan",
+     "what": "The Central Bank set the legal rate of interest under the Civil Procedure Code.",
+     "figs": [
+      {
+       "v": "12.67%",
+       "l": "legal rate of interest a year"
+      }
+     ],
+     "points": [
+      "The market rate under the Debt Recovery (Special Provisions) Act is also 12.67%, set by Gazette 2519/42",
+      "Both rates apply from 1 January 2027"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Legal rate of interest, Gazette 2519/41",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
+      },
+      {
+       "t": "Market rate of interest, Gazette 2519/42",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048835%20%28E%29_1798621587.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "status": "record",
    "chair": "",
@@ -1194,21 +1244,23 @@
      "track": "law",
      "title": "Rabies and dog registration bill certified",
      "status": "Now law",
-     "what": "Parliament's record shows the certificate endorsed on 17 December; it is Act No. 32 of 2026.",
+     "what": "Act No. 32 of 2026 was certified on 17 December; it starts on a date the Minister sets by Gazette.",
      "points": [
-      "Passed on 7 December with amendments"
+      "Passed on 7 December with amendments",
+      "The Act text is now published"
      ],
      "bills": [
       "G6438"
      ],
      "conf": [
-      "bh"
-     ],
-     "await": [
+      "bh",
       "act"
      ],
-     "next": "Details to be added when the Act text is published.",
      "src": [
+      {
+       "t": "Rabies and dogs Act, No. 32 of 2026",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/PL%20159456%20%5BE%5D%20_1798611371.pdf"
+      },
       {
        "t": "Bill details",
        "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6438"
@@ -1216,6 +1268,16 @@
       {
        "t": "Acts listing, Parliament",
        "u": "https://www.parliament.lk/en/business-of-parliament/acts-listing"
+      }
+     ],
+     "figs": [
+      {
+       "v": "6 months",
+       "l": "to register a dog after start"
+      },
+      {
+       "v": "Rs. 10,000",
+       "l": "maximum fine"
       }
      ]
     }
@@ -2223,27 +2285,31 @@
      "figs": [
       {
        "v": "Rs. 10,000",
-       "l": "maximum fine in bill as presented"
+       "l": "maximum fine"
       },
       {
        "v": "12 months",
-       "l": "breeding licence, as presented"
+       "l": "length of a breeding licence"
       }
      ],
      "points": [
-      "Repeals the Rabies Ordinance and the Dog Registration Ordinance"
+      "Repeals the Rabies Ordinance and the Dog Registration Ordinance",
+      "Amended: pet shops selling dogs also need a licence",
+      "Amended: the start date is set by the Minister",
+      "Amended: six months allowed to register a dog",
+      "Amended: detention rules for suspected rabies cover other domestic animals"
      ],
      "bills": [
       "G6438"
      ],
      "conf": [
-      "bh"
+      "bh",
+      "act"
      ],
      "await": [
-      "act",
       "hansard"
      ],
-     "next": "Amendments to be added when the Act is printed.",
+     "next": "Debate details to be added from the Hansard.",
      "src": [
       {
        "t": "Business of the House, 7 Dec",
@@ -2256,6 +2322,10 @@
       {
        "t": "Bill details",
        "u": "https://www.parliament.lk/en/business-of-parliament/bill-details/G6438"
+      },
+      {
+       "t": "Rabies and dogs Act, No. 32 of 2026",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/PL%20159456%20%5BE%5D%20_1798611371.pdf"
       }
      ]
     },
@@ -4295,107 +4365,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-17",
-   "status": "record",
-   "chair": "Speaker Dr. Jagath Wickramaratne",
-   "hours": "9.30 am to 6.30 pm",
-   "headline": "Budget debate, fourth day",
-   "summary": "Fourth day of the 2027 Budget debate. A public accounts committee approved writing off old farm-account losses.",
-   "items": [
-    {
-     "track": "money",
-     "title": "Appropriation Bill 2027: second reading debate",
-     "status": "Debate continues",
-     "what": "Fourth of seven allotted days of debate; adjourned at 6.30 pm.",
-     "figs": [
-      {
-       "v": "4 of 7",
-       "l": "second reading debate days held"
-      }
-     ],
-     "points": [
-      "Second reading vote set for 20 November"
-     ],
-     "bills": [
-      "G6443"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 17 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5554"
-      },
-      {
-       "t": "Hansard, 17 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24701_english_2026-11-17.pdf"
-      }
-     ]
-    },
-    {
-     "track": "oversight",
-     "title": "Old agriculture account losses written off",
-     "status": "Approved",
-     "what": "The Committee on Public Accounts approved writing off losses in four old Department of Agriculture advance accounts.",
-     "figs": [
-      {
-       "v": "Rs. 35.7m",
-       "l": "Agricultural Repair Workshop account"
-      },
-      {
-       "v": "Rs. 23.97m",
-       "l": "Potato Cultivation Extension account, closed 1996"
-      },
-      {
-       "v": "Rs. 5m",
-       "l": "Welisara Agricultural Workshop account"
-      },
-      {
-       "v": "Rs. 421,884",
-       "l": "Narahenpita Agricultural Central Stores account"
-      }
-     ],
-     "points": [
-      "The committee asked for proper accounting records and stronger financial controls"
-     ],
-     "conf": [
-      "bh"
-     ],
-     "src": [
-      {
-       "t": "Parliament news, write-off of working losses",
-       "u": "https://www.parliament.lk/en/home/parliament-news/view/5559"
-      }
-     ]
-    },
-    {
-     "track": "record",
-     "title": "Raised: issues in free health service",
-     "status": "Answered",
-     "what": "The Minister of Health replied to a question on the free health service.",
-     "points": [
-      "Asked by the Leader of the Opposition under Standing Order 27(2)"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 17 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5554"
-      },
-      {
-       "t": "Hansard, 17 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24701_english_2026-11-17.pdf"
-      }
-     ]
-    }
-   ]
   }
  ],
  "billsSince": "2024-11-21",
@@ -4561,6 +4530,8 @@
   "2518/27": "https://www.treasury.gov.lk/api/file/52d6f0c5-a195-4b64-9ebf-893908a83ebd",
   "2518/29": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208225%20%28E%29_1797678443.pdf",
   "2519/05": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048832%20-%20I%20%28I%29%20%28E%29%20SRI%20PADA%20PILGRIMAGE%20SEASON%20PRESS_1797945241.pdf",
-  "2519/22": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
+  "2519/22": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf",
+  "2519/41": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf",
+  "2519/42": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048835%20%28E%29_1798621587.pdf"
  }
 }

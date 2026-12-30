@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-30",
  "bills": [
   {
    "id": "G6450",
@@ -74,6 +74,10 @@
     "sum": "Makes yearly rabies vaccination and registration compulsory for dogs, run by local authorities.",
     "figs": [
      {
+      "v": "6 months",
+      "l": "to register a dog after the start date"
+     },
+     {
       "v": "Rs. 2,000",
       "l": "penalty if still unregistered after 14 days"
      },
@@ -88,30 +92,30 @@
      {
       "v": "12 months",
       "l": "length of a breeding licence"
-     },
-     {
-      "v": "5 years",
-      "l": "between national dog censuses"
      }
     ],
     "changes": [
      "Dogs over six weeks old must be vaccinated and registered every year with the local authority.",
      "Local authorities keep a Register of Dogs, vaccinate stray dogs, and sterilise and release them where they were caught.",
-     "Breeding dogs for sale needs a local authority licence, renewed every 12 months.",
-     "A dog confirmed rabid may be put down by a government vet; healthy detained dogs are vaccinated, sterilised and released.",
+     "Breeding centres and pet shops selling dogs need a local authority licence, renewed every 12 months.",
+     "A detained animal found to have rabies may be put down by a vet; healthy ones are vaccinated, sterilised and released.",
      "Owners are liable for damage their dogs cause.",
      "Replaces the Rabies Ordinance and the Dog Registration Ordinance."
     ],
     "who": [
      "Dog owners",
      "Local authorities",
-     "Dog breeders",
+     "Dog breeders and pet shops",
      "Veterinary surgeons",
      "Police and health officers"
     ],
-    "when": "The bill set no start date; certified on 17 December 2026.",
-    "note": "Based on the bill as presented on 24 September 2026. It passed with amendments on 7 December and was certified on 17 December; to be updated when the Act is printed.",
+    "when": "Starts on a date the Minister sets by Order in the Gazette; not yet set.",
+    "note": "Written from the Act as certified on 17 December 2026. It passed with amendments on 7 December, which added pet shops and a six-month period to register.",
     "src": [
+     {
+      "t": "Rabies and dogs Act, No. 32 of 2026",
+      "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/PL%20159456%20%5BE%5D%20_1798611371.pdf"
+     },
      {
       "t": "Bill text",
       "u": "https://www.parliament.lk/uploads/bills/gbills/english/6438.pdf"
