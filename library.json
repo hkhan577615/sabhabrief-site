@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bills": [
+  {
+   "id": "GP-095-2026",
+   "t": "Sri Lanka Cricket (Amendment)",
+   "a": "Sport",
+   "about": "Would set waiting periods before former cricket officials and directors can join or rejoin the board.",
+   "src": [
+    {
+     "t": "Bill as published, 31 Dec 2026",
+     "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PL16099%28E%29_1798710862.pdf"
+    },
+    {
+     "t": "Government Printer: bills",
+     "u": "https://documents.gov.lk/web/bills"
+    }
+   ]
+  },
   {
    "id": "G6450",
    "t": "Welfare Benefits (Amendment)",

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T21:42:57+05:30",
+ "updated": "2026-12-31T21:43:24+05:30",
  "status": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
  },
@@ -115,14 +115,14 @@
    "k": "bh",
    "name": "Daily record",
    "gives": "Business of the House and Parliament news: what was decided",
-   "latest": "2026-12-30",
+   "latest": "2026-12-31",
    "u": "https://www.parliament.lk/en/home/business-of-the-house"
   },
   {
    "k": "gazette",
    "name": "Gazette",
    "gives": "Bills, orders and regulations as published",
-   "latest": "2026-12-28",
+   "latest": "2026-12-31",
    "u": "https://documents.gov.lk/web/extra_gazettes"
   },
   {
@@ -156,6 +156,20 @@
    "note": "Ministries can spend under the Appropriation Act, No. 31 of 2026, from this date.",
    "bill": "G6443",
    "u": "https://www.parliament.lk/en/home/parliament-news/view/5684"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Vehicle excise duty rises, Gazette 2521/43",
+   "track": "money",
+   "note": "Adds a 10% charge on top of excise duty rates on cars, vans, buses and lorries.",
+   "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Food import levies for 2027, Gazette 2521/41",
+   "track": "money",
+   "note": "Sets levies per kilogram on imported onions, potatoes, fruit, fish, edible oils and other foods.",
+   "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
   },
   {
    "date": "2027-01-01",
@@ -290,9 +304,25 @@
   {
    "t": "Legal rate of interest, Gazette 2519/41",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
+  },
+  {
+   "t": "Vehicle excise order, Gazette 2521/43",
+   "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
+  },
+  {
+   "t": "Special commodity levy order, Gazette 2521/41",
+   "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
   }
  ],
  "pipeline": [
+  {
+   "id": "GP-095-2026",
+   "st": 0,
+   "label": "Published",
+   "chg": "2026-12-31",
+   "dt": "Published 31 Dec · first reading next",
+   "watch": false
+  },
   {
    "id": "G6450",
    "st": 1,
@@ -1064,6 +1094,130 @@
       {
        "t": "Order Book, from 5 January 2027",
        "u": "https://www.parliament.lk/uploads/businessdocs/english/24849_english_2026-12-18.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "status": "record",
+   "chair": "",
+   "hours": "No sitting",
+   "headline": "Vehicle duty and food levies set",
+   "summary": "An extra 10% is added to vehicle excise duty rates and food import levies are set for 2027, both from 1 January.",
+   "items": [
+    {
+     "track": "money",
+     "title": "Vehicle excise duty raised, Gazette 2521/43",
+     "status": "From 1 Jan",
+     "what": "The order adds a 10% charge on top of the existing excise duty rates on motor vehicles.",
+     "figs": [
+      {
+       "v": "+10%",
+       "l": "added to listed vehicle duty rates"
+      },
+      {
+       "v": "Rs. 3,850/cm³ + 10%",
+       "l": "petrol car, 1,000 to 1,300 cc"
+      },
+      {
+       "v": "Rs. 24,100/kW + 10%",
+       "l": "electric car, 50–100 kW, under one year"
+      }
+     ],
+     "points": [
+      "Covers cars, vans, buses and lorries",
+      "The rates per unit, per cm³ and per kW stay the same, with 10% added; some percentage rates rise by 10 points, such as 300% to 310%",
+      "Made under the Excise (Special Provisions) Act, No. 13 of 1989, section 3"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Vehicle excise order, Gazette 2521/43",
+       "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
+      },
+      {
+       "t": "Acts, gazettes and circulars, Ministry of Finance",
+       "u": "https://www.treasury.gov.lk/acts-gazettes-circulars"
+      }
+     ]
+    },
+    {
+     "track": "money",
+     "title": "2027 food import levies, Gazette 2521/41",
+     "status": "From 1 Jan",
+     "what": "The order replaces levies that expire on 31 December 2026 and runs to 31 December 2027.",
+     "figs": [
+      {
+       "v": "Rs. 50/kg",
+       "l": "onions and garlic"
+      },
+      {
+       "v": "Rs. 80/kg",
+       "l": "potatoes"
+      },
+      {
+       "v": "25 cents/kg",
+       "l": "lentils (dhal)"
+      },
+      {
+       "v": "Rs. 600/kg",
+       "l": "apples, grapes and fresh oranges"
+      }
+     ],
+     "points": [
+      "Also covers fish, dairy products, edible oils, spices and salt",
+      "Donated dates for Ramazan pay Rs. 1 a kilogram until 10 March 2027",
+      "Made under the Special Commodity Levy Act, No. 48 of 2007, sections 2 and 5"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "src": [
+      {
+       "t": "Special commodity levy order, Gazette 2521/41",
+       "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
+      },
+      {
+       "t": "Acts, gazettes and circulars, Ministry of Finance",
+       "u": "https://www.treasury.gov.lk/acts-gazettes-circulars"
+      }
+     ]
+    },
+    {
+     "track": "law",
+     "title": "Sri Lanka Cricket amendment bill published",
+     "status": "Published",
+     "what": "The bill would amend the Sri Lanka Cricket Act, No. 30 of 2026.",
+     "figs": [
+      {
+       "v": "2 years",
+       "l": "wait before a director can return"
+      },
+      {
+       "v": "4 years",
+       "l": "wait for former club office bearers"
+      }
+     ],
+     "points": [
+      "The two-year wait follows a four-year term on the board",
+      "The four-year wait applies to appointment as an independent director",
+      "The Minister could ask the board for progress reports"
+     ],
+     "bills": [
+      "GP-095-2026"
+     ],
+     "conf": [
+      "gazette"
+     ],
+     "next": "It has yet to be presented in Parliament.",
+     "src": [
+      {
+       "t": "Bill as published, 31 Dec 2026",
+       "u": "https://documents.gov.lk/api/content-file-proxy?file=/bill-content/PL16099%28E%29_1798710862.pdf"
       }
      ]
     }
@@ -4277,94 +4431,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "status": "record",
-   "chair": "Speaker Dr. Jagath Wickramaratne",
-   "hours": "9.30 am to 6.55 pm",
-   "headline": "Immigration bill cleared by committee",
-   "summary": "Fifth day of the 2027 Budget debate. An oversight committee approved the Immigration bill with amendments.",
-   "items": [
-    {
-     "track": "law",
-     "title": "Immigration bill cleared by oversight committee",
-     "status": "Committee approved",
-     "what": "The justice oversight committee approved the bill, subject to amendments required by the Supreme Court.",
-     "points": [
-      "Would replace the Immigrants and Emigrants Act and the 1971 passport law",
-      "Safeguards added so biometric data use follows the Personal Data Protection Act",
-      "Allows limited powers for the armed forces and Coast Guard to stop illegal entry",
-      "Sets the legal basis for automated passport gates"
-     ],
-     "bills": [
-      "G6442"
-     ],
-     "conf": [
-      "bh"
-     ],
-     "next": "Second reading is listed for Thursday 7 January 2027.",
-     "src": [
-      {
-       "t": "Parliament news, committee approves Immigration bill",
-       "u": "https://www.parliament.lk/en/home/parliament-news/view/5563"
-      }
-     ]
-    },
-    {
-     "track": "money",
-     "title": "Appropriation Bill 2027: second reading debate",
-     "status": "Debate continues",
-     "what": "Fifth of seven allotted days of debate; adjourned at 6.55 pm.",
-     "figs": [
-      {
-       "v": "5 of 7",
-       "l": "second reading debate days held"
-      }
-     ],
-     "bills": [
-      "G6443"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 18 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5558"
-      },
-      {
-       "t": "Hansard, 18 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24747_english_2026-11-18.pdf"
-      }
-     ]
-    },
-    {
-     "track": "record",
-     "title": "Raised: social development institute, school meals",
-     "status": "Questions",
-     "what": "A question on the National Institute of Social Development was answered; school nutrition funding was raised at adjournment.",
-     "points": [
-      "The Prime Minister replied on affiliating the institute with a national university",
-      "Adjournment motion on more funds for school and preschool nutrition, moved by Rohini Kumari Wijerathna"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 18 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5558"
-      },
-      {
-       "t": "Hansard, 18 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24747_english_2026-11-18.pdf"
-      }
-     ]
-    }
-   ]
   }
  ],
  "billsSince": "2024-11-21",
@@ -4385,6 +4451,35 @@
    }
   ],
   "items": [
+   {
+    "no": "2521/44",
+    "d": "2026-12-31",
+    "kind": "Extraordinary",
+    "cat": "appt",
+    "t": "Ten lawyers appointed President's Counsel",
+    "by": "Presidential Secretariat",
+    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048895%20%28E%29_1798720627.pdf"
+   },
+   {
+    "no": "2521/43",
+    "d": "2026-12-31",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Vehicle excise duty: 10% added to rates",
+    "by": "Ministry of Finance",
+    "sum": "From 1 January 2027, 10% is added to the listed excise duty rates on cars, vans, buses and lorries.",
+    "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
+   },
+   {
+    "no": "2521/41",
+    "d": "2026-12-31",
+    "kind": "Extraordinary",
+    "cat": "tax",
+    "t": "Food import levies set for 2027",
+    "by": "Ministry of Finance",
+    "sum": "Sets special commodity levies on 58 groups of imported food items from 1 January to 31 December 2027.",
+    "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
+   },
    {
     "no": "2521/10",
     "d": "2026-12-28",
