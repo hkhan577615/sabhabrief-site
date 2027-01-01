@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T21:43:24+05:30",
+ "updated": "2027-01-01T21:41:51+05:30",
  "status": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sitting": false,
-  "text": "No sitting today. Parliament next sits on Tuesday 5 January 2027 at 9.30 am."
+  "text": "No sitting today. Parliament next sits on Tuesday 5 January at 9.30 am."
  },
  "brief": {
   "day": {
@@ -115,7 +115,7 @@
    "k": "bh",
    "name": "Daily record",
    "gives": "Business of the House and Parliament news: what was decided",
-   "latest": "2026-12-31",
+   "latest": "2027-01-01",
    "u": "https://www.parliament.lk/en/home/business-of-the-house"
   },
   {
@@ -136,7 +136,7 @@
    "k": "hansard",
    "name": "Hansard",
    "gives": "Votes, amounts and full answers",
-   "latest": "2026-11-26",
+   "latest": "2026-11-27",
    "u": "https://www.parliament.lk/en/business-of-parliament/hansards"
   }
  ],
@@ -1094,6 +1094,34 @@
       {
        "t": "Order Book, from 5 January 2027",
        "u": "https://www.parliament.lk/uploads/businessdocs/english/24849_english_2026-12-18.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "status": "record",
+   "chair": "",
+   "hours": "No sitting",
+   "headline": "New audit commission member takes oath",
+   "summary": "A new member of the Audit Service Commission took the oath of secrecy before the Speaker.",
+   "items": [
+    {
+     "track": "record",
+     "title": "Audit Service Commission member takes oath",
+     "status": "Sworn in",
+     "what": "Indrani Samarage, a former Deputy Auditor General, took the oath of secrecy before the Speaker.",
+     "points": [
+      "The oath is required by the National Audit Act, No. 19 of 2018, section 9"
+     ],
+     "conf": [
+      "bh"
+     ],
+     "src": [
+      {
+       "t": "Parliament news, audit commission member takes oath",
+       "u": "https://www.parliament.lk/en/home/parliament-news/view/5706"
       }
      ]
     }
@@ -3549,22 +3577,25 @@
       {
        "v": "Rs. 17.3bn",
        "l": "fisheries, 2027"
+      },
+      {
+       "v": "Rs. 5.55bn",
+       "l": "added to fisheries capital spending"
       }
      ],
      "points": [
-      "Head 151, fisheries, passed with amendments; the others unchanged"
+      "Fisheries ministry capital spending (Head 151) was raised from Rs. 7.27bn to Rs. 12.82bn by amendment",
+      "The increase pays for three Budget proposals, numbers 32, 38 and 39",
+      "The other heads passed unchanged"
      ],
      "bills": [
       "G6443"
      ],
      "conf": [
       "bh",
-      "act"
-     ],
-     "await": [
+      "act",
       "hansard"
      ],
-     "next": "Speeches and figures to be added from the Hansard.",
      "src": [
       {
        "t": "Business of the House, 27 Nov",
@@ -3577,6 +3608,10 @@
       {
        "t": "Appropriation Act, No. 31 of 2026",
        "u": "https://documents.gov.lk/api/content-file-proxy?file=/act-content/Appropriation%28E%29%20Act%20%282%29_1797936901.pdf"
+      },
+      {
+       "t": "Hansard, 27 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24892_english_2026-11-27.pdf"
       }
      ]
     },
@@ -3639,6 +3674,73 @@
       {
        "t": "User-fee highway order, Gazette 2516/36",
        "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208186%20%28E%29_1796114923.pdf"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "Answer: small business loans",
+     "status": "Answered",
+     "what": "The Deputy Minister of Industry gave the lending totals for small business loan schemes.",
+     "figs": [
+      {
+       "v": "Rs. 33.2bn",
+       "l": "lent in 2026, to 15 November"
+      },
+      {
+       "v": "2,879",
+       "l": "borrowers in 2026"
+      },
+      {
+       "v": "Rs. 9.3bn",
+       "l": "lent to businesses hit by Cyclone Ditwah"
+      }
+     ],
+     "points": [
+      "The cyclone loans went to 3,968 borrowers",
+      "In 2025 the SMILE III scheme lent Rs. 2,045 million to 298 borrowers",
+      "The Ministry of Finance has run the lending since 2026"
+     ],
+     "conf": [
+      "hansard"
+     ],
+     "src": [
+      {
+       "t": "Hansard, 27 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24892_english_2026-11-27.pdf"
+      }
+     ]
+    },
+    {
+     "track": "record",
+     "title": "Answer: homes for police station heads",
+     "status": "Answered",
+     "what": "The Minister of Public Security said 251 police stations have no official residence for the officer in charge.",
+     "figs": [
+      {
+       "v": "251",
+       "l": "stations without an official residence"
+      },
+      {
+       "v": "57",
+       "l": "residences being built"
+      },
+      {
+       "v": "Rs. 1.1bn",
+       "l": "cost of building to 31 December 2026"
+      }
+     ],
+     "points": [
+      "357 residences are allocated, 46 of them still to be handed over",
+      "17 private houses are rented at Rs. 5.2 million a year"
+     ],
+     "conf": [
+      "hansard"
+     ],
+     "src": [
+      {
+       "t": "Hansard, 27 Nov",
+       "u": "https://www.parliament.lk/uploads/businessdocs/english/24892_english_2026-11-27.pdf"
       }
      ]
     }
@@ -4300,137 +4402,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-19",
-   "status": "record",
-   "chair": "Deputy Speaker Dr. Rizvie Salih",
-   "hours": "9.30 am to 6.33 pm",
-   "headline": "Budget debate, sixth day",
-   "summary": "Sixth day of the 2027 Budget debate. A committee reviewed abandoned school projects, and electricity licence rules were gazetted.",
-   "items": [
-    {
-     "track": "money",
-     "title": "Appropriation Bill 2027: second reading debate",
-     "status": "Debate continues",
-     "what": "Sixth of seven allotted days of debate; adjourned at 6.33 pm.",
-     "figs": [
-      {
-       "v": "6 of 7",
-       "l": "second reading debate days held"
-      }
-     ],
-     "bills": [
-      "G6443"
-     ],
-     "conf": [
-      "bh",
-      "hansard"
-     ],
-     "src": [
-      {
-       "t": "Business of the House, 19 Nov",
-       "u": "https://www.parliament.lk/en/home/business-of-the-house/view/5561"
-      },
-      {
-       "t": "Hansard, 19 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24772_english_2026-11-19.pdf"
-      }
-     ]
-    },
-    {
-     "track": "law",
-     "title": "Electricity licence application rules, Gazette 2515/21",
-     "status": "Gazetted",
-     "what": "The Minister of Energy set the forms for applying for or extending electricity licences.",
-     "points": [
-      "Cited as the Electricity (Applications for Licences) Regulations of 2026",
-      "Made under the Sri Lanka Electricity Act, No. 36 of 2024, section 50"
-     ],
-     "conf": [
-      "gazette"
-     ],
-     "src": [
-      {
-       "t": "Electricity licence regulations, Gazette 2515/21",
-       "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048548%20%28E%29_1795581742.pdf"
-      }
-     ]
-    },
-    {
-     "track": "oversight",
-     "title": "72 abandoned education projects examined",
-     "status": "Reviewed",
-     "what": "The Committee on Public Accounts reviewed education projects started between 2018 and 2021 and later abandoned.",
-     "figs": [
-      {
-       "v": "72",
-       "l": "projects started and later abandoned"
-      },
-      {
-       "v": "Rs. 1,664m",
-       "l": "approximately spent on them"
-      },
-      {
-       "v": "35",
-       "l": "since completed"
-      },
-      {
-       "v": "20",
-       "l": "still stalled over contracts"
-      }
-     ],
-     "points": [
-      "The committee asked for a report on funds given to each school under the National Schools programme"
-     ],
-     "conf": [
-      "bh"
-     ],
-     "src": [
-      {
-       "t": "Parliament news, abandoned education projects",
-       "u": "https://www.parliament.lk/en/home/parliament-news/view/5575"
-      }
-     ]
-    },
-    {
-     "track": "record",
-     "title": "Forest cover put at 29.47%",
-     "status": "Answer tabled",
-     "what": "The Minister of Environment's written answer gave forest cover and steps taken to raise it.",
-     "figs": [
-      {
-       "v": "29.47%",
-       "l": "forest cover, 2023 survey"
-      },
-      {
-       "v": "32%",
-       "l": "target by 2030"
-      },
-      {
-       "v": "113",
-       "l": "forests declared reserves in two years"
-      },
-      {
-       "v": "71,990 ha",
-       "l": "area of those forests"
-      }
-     ],
-     "conf": [
-      "bh"
-     ],
-     "src": [
-      {
-       "t": "Parliament news, forest cover answer",
-       "u": "https://www.parliament.lk/en/home/parliament-news/view/5562"
-      },
-      {
-       "t": "Order Paper, 19 Nov",
-       "u": "https://www.parliament.lk/uploads/businessdocs/english/24629_english_2026-11-19.pdf"
-      }
-     ]
-    }
-   ]
   }
  ],
  "billsSince": "2024-11-21",
@@ -4612,7 +4583,6 @@
  },
  "gzlinks": {
   "2481/09": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/2481-09_E_1784568053.pdf",
-  "2515/21": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048548%20%28E%29_1795581742.pdf",
   "2515/28": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208167%20%20%28E%29_1796384099.pdf",
   "2515/29": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048556%20%28E%29%20NEW_1795607959.pdf",
   "2516/02": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048570%20%28E%29_1795604975.pdf",
