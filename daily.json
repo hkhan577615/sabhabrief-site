@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T21:41:51+05:30",
+ "updated": "2027-01-02T07:41:11+05:30",
  "status": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sitting": false,
   "text": "No sitting today. Parliament next sits on Tuesday 5 January at 9.30 am."
  },
@@ -150,49 +150,6 @@
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048832%20-%20I%20%28I%29%20%28E%29%20SRI%20PADA%20PILGRIMAGE%20SEASON%20PRESS_1797945241.pdf"
   },
   {
-   "date": "2027-01-01",
-   "label": "2027 Budget takes effect",
-   "track": "money",
-   "note": "Ministries can spend under the Appropriation Act, No. 31 of 2026, from this date.",
-   "bill": "G6443",
-   "u": "https://www.parliament.lk/en/home/parliament-news/view/5684"
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Vehicle excise duty rises, Gazette 2521/43",
-   "track": "money",
-   "note": "Adds a 10% charge on top of excise duty rates on cars, vans, buses and lorries.",
-   "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Food import levies for 2027, Gazette 2521/41",
-   "track": "money",
-   "note": "Sets levies per kilogram on imported onions, potatoes, fruit, fish, edible oils and other foods.",
-   "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Ports levy exemptions start, Gazette 2520/27",
-   "track": "money",
-   "note": "Newsprint and certain batteries become exempt from the Ports and Airports Development Levy on imports.",
-   "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Colombo parking fees change, Gazette 2520/11",
-   "track": "money",
-   "note": "New hourly street parking rates and late fees start in the city of Colombo.",
-   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Legal interest rate becomes 12.67%, Gazette 2519/41",
-   "track": "law",
-   "note": "The Central Bank sets this rate under the Civil Procedure Code, the law on civil court cases.",
-   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
-  },
-  {
    "date": "2027-01-05",
    "label": "Parliament sits again",
    "track": "record"
@@ -292,26 +249,6 @@
   {
    "t": "Coal inquiry extension, Gazette 2519/22",
    "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048836%20%28E%29_1797425625.pdf"
-  },
-  {
-   "t": "Ports levy order, Gazette 2520/27",
-   "u": "https://www.treasury.gov.lk/api/file/f8b1337e-f3f0-4e40-8497-eba0c0f04bd7"
-  },
-  {
-   "t": "Parking fees notice, Gazette 2520/11",
-   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/PG%208251%20%28E%29%20%20%20%5BIV%20-%20B%5D_1798544771.pdf"
-  },
-  {
-   "t": "Legal rate of interest, Gazette 2519/41",
-   "u": "https://documents.gov.lk/api/content-file-proxy?file=/extra-gazette-content/G%2048686%20%28E%29_1798621554.pdf"
-  },
-  {
-   "t": "Vehicle excise order, Gazette 2521/43",
-   "u": "https://www.treasury.gov.lk/api/file/81003c12-9777-4923-b93b-2e3ad09bdea8"
-  },
-  {
-   "t": "Special commodity levy order, Gazette 2521/41",
-   "u": "https://www.treasury.gov.lk/api/file/3287d112-53fa-4ee3-87bb-f25036825595"
   }
  ],
  "pipeline": [
